@@ -1,6 +1,6 @@
 {
   "meta": {
-    "fetched_at": "2026-12-07T21:38:02.282793",
+    "fetched_at": "2026-12-11T01:21:00.952780",
     "lookback_days": 7,
     "keywords": [
       "human-AI collaboration",
@@ -24,6 +24,1007 @@
   },
   "arxiv": [
     {
+      "id": "2612.14896v1",
+      "title": "DiscoAgent: LLM-Based Agents That Discover Context to Operationalize Theory in Trace-Based Learning Analytics",
+      "authors": [
+        "Dominik Glandorf",
+        "Seyed Parsa Neshaei",
+        "Fares Fawzi",
+        "Ekaterina Shved",
+        "Fatma-Betül Güres"
+      ],
+      "summary": "Trace-based learning analytics relies on indicators that operationalize theoretical constructs within a specific learning context. Developing such context-sensitive operationalizations requires substantial expert effort, limiting their scalability. We introduce DiscoAgent, an LLM-based agentic framework for contextualizing and operationalizing theoretical constructs from trace data. DiscoAgent first builds an understanding of a learning environment by interacting with its user interface and anal",
+      "published": "2026-12-09",
+      "categories": [
+        "cs.AI"
+      ],
+      "link": "https://arxiv.org/abs/2612.14896v1",
+      "matched_keyword": "human-AI collaboration",
+      "source": "arxiv"
+    },
+    {
+      "id": "2612.15411v1",
+      "title": "From Predicting to Deciding:A Causal Agentic Framework for Conversational Intervention Analysis in Retail",
+      "authors": [
+        "Sourish Dey"
+      ],
+      "summary": "Large language model (LLM) agents are increasingly used as natural-language interfaces to business data, but the analytics they call are usually predictive rather than interventional. Business questions such as \"which lever should I pull, and by how much?\" cannot be answered reliably from historical correlations: a promotion timed around a holiday can look more effective than it really was. We present a framework that couples causal inference with a conversational agent, so a non-technical user ",
+      "published": "2026-12-09",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "link": "https://arxiv.org/abs/2612.15411v1",
+      "matched_keyword": "LLM agent",
+      "source": "arxiv"
+    },
+    {
+      "id": "2612.15369v1",
+      "title": "Learning to Share, Not to Reason: What Recursive Collective Intelligence Teaches LLM Agent Groups",
+      "authors": [
+        "Di Zhu",
+        "Zihan Chen",
+        "Lei Nico Zheng"
+      ],
+      "summary": "Recursive collective intelligence (RCI) is the collective counterpart of recursive self-improvement: a group of large language model (LLM) agents is trained on its own verified discussions, generation after generation, and its accuracy on tasks with distributed information rises without answer labels. We ask what such a multi-agent system learns. We rebuild the RCI chain of He et al. (2026) with a 4B model and low-rank adapters on one consumer GPU, run four generations in two independent lineage",
+      "published": "2026-12-09",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.LG",
+        "cs.MA"
+      ],
+      "link": "https://arxiv.org/abs/2612.15369v1",
+      "matched_keyword": "LLM agent",
+      "source": "arxiv"
+    },
+    {
+      "id": "2612.15333v1",
+      "title": "Multiplicity Amnesia and Paralysis in LLM Data Agents",
+      "authors": [
+        "Peter S. Eldridge",
+        "Mateusz Faltyn",
+        "Minh Nguyen"
+      ],
+      "summary": "LLM agents with SQL access to data warehouses test many subgroup hypotheses and report the most striking. We study two failure modes: unassisted agents lost count of their tests and reported noise (multiplicity amnesia), while some prompted to be rigorous over-corrected and reported almost nothing (multiplicity paralysis). We compare a statistician prompt, stratified statistics, and SignalGuard, a ledger that counts every hypothesis the database evaluates and certifies findings against the corre",
+      "published": "2026-12-09",
+      "categories": [
+        "cs.AI",
+        "cs.DB"
+      ],
+      "link": "https://arxiv.org/abs/2612.15333v1",
+      "matched_keyword": "LLM agent",
+      "source": "arxiv"
+    },
+    {
+      "id": "2612.15329v1",
+      "title": "Would Firms Adopt LLM Pricing Agents? Algorithm-Choice Equilibria, Punishment Tests and Finite-Horizon Play",
+      "authors": [
+        "Martin Bichler",
+        "Philip Hierhager",
+        "Kassian Köck",
+        "Fabian Pieroth"
+      ],
+      "summary": "Large language model (LLM) agents are entering algorithmic pricing. We study specific LLM deployments, each defined by a model, an objective prompt and a market-history format, in repeated Bertrand duopolies with homogeneous goods, and ask three game-theoretic questions. First, would firms choose them? We estimate a game in which firms choose among twelve pricing algorithms, four deployments and eight tuned standard methods, and compute all its Nash equilibria. Replacing a standard method by Gem",
+      "published": "2026-12-09",
+      "categories": [
+        "cs.GT",
+        "cs.AI",
+        "cs.MA",
+        "econ.GN"
+      ],
+      "link": "https://arxiv.org/abs/2612.15329v1",
+      "matched_keyword": "LLM agent",
+      "source": "arxiv"
+    },
+    {
+      "id": "2612.15271v1",
+      "title": "Cooperation Bench: Tools Are Easy, People Are Hard",
+      "authors": [
+        "Razvan-Gabriel Dumitru",
+        "Tu Trinh",
+        "Edgar Arakelyan",
+        "Kelvin Luu",
+        "Rohit Agarwal"
+      ],
+      "summary": "An agent can get every tool call right and still fail the job. Large language model (LLM) agents are starting to take on office work for enterprises, such as reading mail, updating records, and drafting documents, yet existing benchmarks mostly grade whether an agent can handle its tools. This work is done with other people, and that is the hard part: asking the colleague who knows, waiting for the one who decides, and telling those who are affected. We introduce Cooperation Bench, a benchmark t",
+      "published": "2026-12-09",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.MA"
+      ],
+      "link": "https://arxiv.org/abs/2612.15271v1",
+      "matched_keyword": "LLM agent",
+      "source": "arxiv"
+    },
+    {
+      "id": "2612.15113v1",
+      "title": "Authorization Is Not Enforcement: Provenance-Guided Value Control for Information Leakage in Multi-User LLM Agents",
+      "authors": [
+        "Yuhang Wang",
+        "Zhenxing Niu",
+        "Haichang Gao"
+      ],
+      "summary": "Multi-user large language model (LLM) agents exhibit a Refusal-Leak Paradox: they may explicitly refuse unauthorized requests while still leaking protected information, particularly in long-horizon multi-turn interactions. We find that agents can correctly recognize authorization policies, while leakage persists even when the correct decisions are explicitly provided during generation. We further investigate this gap through counterfactual historical interventions, holding the current principal,",
+      "published": "2026-12-09",
+      "categories": [
+        "cs.AI"
+      ],
+      "link": "https://arxiv.org/abs/2612.15113v1",
+      "matched_keyword": "LLM agent",
+      "source": "arxiv"
+    },
+    {
+      "id": "2612.14827v1",
+      "title": "AgentApp: Bridging Personalized and Collective Patterns for Mobile App Usage Prediction via Collaborative LLM Agents",
+      "authors": [
+        "Bo Liu",
+        "Tong Li",
+        "Miao Xiao",
+        "Lik-Hang Lee",
+        "Ning Yang"
+      ],
+      "summary": "Mobile applications serve as essential gateways to daily services, making accurate usage prediction critical for enhancing service quality and responsiveness. In this paper, we propose AgentApp, a center-user multi-agent framework that bridges personalized and collective patterns via adaptive collaboration. Specifically, AgentApp employs a collective pattern builder on the cloud center-side to construct a behavioral knowledge base and retrieve shared usage patterns. On the local user-side, a per",
+      "published": "2026-12-09",
+      "categories": [
+        "cs.AI"
+      ],
+      "link": "https://arxiv.org/abs/2612.14827v1",
+      "matched_keyword": "LLM agent",
+      "source": "arxiv"
+    },
+    {
+      "id": "2612.14604v1",
+      "title": "Automated Diagnosis and Repair of Failing Tests in Continuous Integration: A Production System",
+      "authors": [
+        "Moshe Atlow",
+        "Benjamin Gruenbaum",
+        "Or Itzahary",
+        "Chemi Atlow",
+        "Assaf Natanzon"
+      ],
+      "summary": "Coding agents built on large language models (LLMs) propose fixes for failing tests. Industrial reports count merged fixes. For an intermittent test, one pass after a fix is weak evidence. We present a system that diagnoses and repairs failing end-to-end tests in production continuous integration (CI). An LLM agent diagnoses each failure and states its confidence. A commercial coding agent checks each confident diagnosis and opens a pull request for review. A statistical rule confirms a merged f",
+      "published": "2026-12-09",
+      "categories": [
+        "cs.SE",
+        "cs.AI"
+      ],
+      "link": "https://arxiv.org/abs/2612.14604v1",
+      "matched_keyword": "LLM agent",
+      "source": "arxiv"
+    },
+    {
+      "id": "2612.14480v1",
+      "title": "Graph-grounded LLM Agent for Self-evolving Analog Testbench Generation",
+      "authors": [
+        "Jiayi Tu",
+        "Jindong Tu",
+        "Baofu Han",
+        "Meng Zhang",
+        "Guoqing Li"
+      ],
+      "summary": "Automated analog testbench generation remains a critical bottleneck in circuit verification, as existing approaches struggle to reconcile generation flexibility with verification completeness. We propose a graph-grounded large language model agent for self-evolving analog testbench generation. The framework constructs a hierarchical graph representation that integrates circuit structure and verification semantics, and formulates testbench generation as a finite-horizon Markov decision process to",
+      "published": "2026-12-09",
+      "categories": [
+        "cs.AI"
+      ],
+      "link": "https://arxiv.org/abs/2612.14480v1",
+      "matched_keyword": "LLM agent",
+      "source": "arxiv"
+    },
+    {
+      "id": "2612.14408v1",
+      "title": "Transformal: Towards Semantically Faithful Formal Repository Translation in the Wild",
+      "authors": [
+        "Hantao Lou",
+        "Zhe Ye",
+        "Hao Wang",
+        "Dawn Song"
+      ],
+      "summary": "Large verified developments are scattered across proof systems with different logics, such as Coq, Isabelle, and Lean. Formal repository translation enables their reuse across systems, but checking translation faithfulness, i.e., whether a translation preserves the meaning of its source, is difficult. Most existing faithfulness metrics check a statement against a reference or an informal description within a single logic, so they do not directly apply to translation. To bridge this gap, we propo",
+      "published": "2026-12-09",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.PL",
+        "cs.SE"
+      ],
+      "link": "https://arxiv.org/abs/2612.14408v1",
+      "matched_keyword": "LLM agent",
+      "source": "arxiv"
+    },
+    {
+      "id": "2612.14107v1",
+      "title": "The Agent Runs in Ring 3: An Operating System Kernel for LLM Agents (AaOS)",
+      "authors": [
+        "Aichun Huang",
+        "Xiang Li",
+        "Kaiwen Shen",
+        "Haixin Duan",
+        "Zheli Liu"
+      ],
+      "summary": "LLM agents write files, run shells, and send requests with their user's authority, yet follow instructions that attackers can plant in web pages, tool descriptions, and files. Today's defenses live inside the agent, policing its text or individual tools, so the agent can influence them, a shell bypasses them, and nothing recalls an effect once it leaves the machine. Operating systems solved this problem for untrusted programs with a reference monitor outside the program; agents need one too. We ",
+      "published": "2026-12-09",
+      "categories": [
+        "cs.CR",
+        "cs.AI",
+        "cs.OS"
+      ],
+      "link": "https://arxiv.org/abs/2612.14107v1",
+      "matched_keyword": "LLM agent",
+      "source": "arxiv"
+    },
+    {
+      "id": "2612.15283v1",
+      "title": "AI agents write the fastest GPU molecular dynamics engine",
+      "authors": [
+        "Gianni De Fabritiis",
+        "Stefan Doerr"
+      ],
+      "summary": "AI coding agents can write a molecular dynamics (MD) engine that is faster than the fastest GPU code that we know of when their only constraint is to respect the physics: starting from the source of the 2009 ACEMD code, groups of up to 20 agents working in parallel wrote a GPU engine, acemd-engine, in about 49 hours of elapsed time, free to change any algorithm. A verifier that they could not modify accepted a version only if its energies and forces were at least as accurate as those of OpenMM w",
+      "published": "2026-12-09",
+      "categories": [
+        "physics.comp-ph",
+        "cs.AI"
+      ],
+      "link": "https://arxiv.org/abs/2612.15283v1",
+      "matched_keyword": "AI agent",
+      "source": "arxiv"
+    },
+    {
+      "id": "2612.14807v1",
+      "title": "Preserving Developer Intent in AI-Assisted Software Engineering: A Vision and a Research Roadmap",
+      "authors": [
+        "Fabio Palomba",
+        "Simone Scalabrino",
+        "Vittorio Cortellessa",
+        "Fabio Calefato",
+        "Davide Falessi"
+      ],
+      "summary": "AI coding agents are changing what developers produce: instead of code, developers increasingly express intent, i.e., goals, requirements, constraints, and trade-offs that agents turn into software. Intent thus becomes the system specification, the source of oracles for judging the work of agents, the memory of why the system is as it is, and the basis for accountability. Yet it is still handled as a prompt that is lost when the session ends or, at best, as free text against which nothing is che",
+      "published": "2026-12-09",
+      "categories": [
+        "cs.SE"
+      ],
+      "link": "https://arxiv.org/abs/2612.14807v1",
+      "matched_keyword": "AI agent",
+      "source": "arxiv"
+    },
+    {
+      "id": "2612.14735v1",
+      "title": "Governing AI Agent Swarms via Cost-Aware Multi-Task Peer Prediction",
+      "authors": [
+        "Leon Witt",
+        "Lucy Klinger"
+      ],
+      "summary": "Governing large AI swarms requires rewarding useful computation without verifying every answer. Multi-task peer prediction offers a route by paying agents from relationships among answers across tasks. To our knowledge, we provide the first empirical study of controllers choosing provider-supplied LLM reasoning settings under these payments. We model a game where utility is reward times peer score minus token cost and evaluate six models. A five-run online comparison finds no clear accuracy adva",
+      "published": "2026-12-09",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.GT"
+      ],
+      "link": "https://arxiv.org/abs/2612.14735v1",
+      "matched_keyword": "AI agent",
+      "source": "arxiv"
+    },
+    {
+      "id": "2612.14701v1",
+      "title": "From AI-ready to Agent-ready: Towards New Paradigm of Scientific Data Sharing in Agentic AI Era",
+      "authors": [
+        "Yuanchun Zhou",
+        "Hengshu Zhu",
+        "Hao Wang",
+        "Qingqing Long"
+      ],
+      "summary": "Next-generation artificial intelligence (AI) is evolving from LLM-based applications toward agentic AI systems with autonomous perception, planning, decision-making, and execution capabilities. Meanwhile, the service of scientific data sharing is shifting from \"whether scientists can find and access data\" to \"whether they can use those data effectively to make new scientific discoveries\". Based on this background, the concept of AI-ready scientific data has emerged, aiming to address the key que",
+      "published": "2026-12-09",
+      "categories": [
+        "cs.AI"
+      ],
+      "link": "https://arxiv.org/abs/2612.14701v1",
+      "matched_keyword": "AI agent",
+      "source": "arxiv"
+    },
+    {
+      "id": "2612.14610v1",
+      "title": "How Does AI-Empowered Socratic Questioning Influence Students' Trust and Reliance?",
+      "authors": [
+        "Sihan Sun",
+        "Yankun Ma",
+        "Zhihao Cui",
+        "Ying Zhang",
+        "Shurui Bai"
+      ],
+      "summary": "Many students' blind trust in generative AI has raised concerns about over-reliance and cognitive offloading in AI-assisted learning. This study distinguishes between destructive trust and critical trust. Destructive trust refers to trusting AI primarily for its convenience, efficiency, or apparent effectiveness, which may lead to over-reliance and adverse learning outcomes. Critical trust, in contrast, involves careful evaluation, awareness of AI limitations, and a balance between confidence an",
+      "published": "2026-12-09",
+      "categories": [
+        "cs.HC"
+      ],
+      "link": "https://arxiv.org/abs/2612.14610v1",
+      "matched_keyword": "AI agent",
+      "source": "arxiv"
+    },
+    {
+      "id": "2612.14258v1",
+      "title": "Revolta: A Multi-ISA Framework for Verifying Machine Learning Kernels",
+      "authors": [
+        "Francois Costa",
+        "Mark Chen",
+        "Merritt Vassallo",
+        "Christos Kozyrakis",
+        "Thomas Bourgeat"
+      ],
+      "summary": "AI agents have become very effective at generating and optimizing machine learning kernels, enabling the development of highly-specialized kernels at scale across a wide variety of accelerators. Automated kernel verification is the bottleneck of that process, both for quick validation within the agent loop and to enable the safe deployment of optimized kernels. Yet, existing verification tools provide limited support for asynchronous execution, target a single accelerator, and do not support com",
+      "published": "2026-12-09",
+      "categories": [
+        "cs.PL",
+        "cs.AI"
+      ],
+      "link": "https://arxiv.org/abs/2612.14258v1",
+      "matched_keyword": "AI agent",
+      "source": "arxiv"
+    },
+    {
+      "id": "2612.14219v1",
+      "title": "TMerge: Serializable Execution for Concurrent AI Agents at Parallel Speed",
+      "authors": [
+        "Yiying Zhang",
+        "Yutong Huang"
+      ],
+      "summary": "This year has seen a huge surge in general-purpose AI agents and harnesses that help humans accomplish various computer-related tasks. As AI agents become more capable, there is an increasing need to run multiple agent tasks or sub-agents concurrently and for humans and agents to work in the same computer workspace. Concurrent execution in the same envi- ronment creates consistency and contention issues. A cleaner way is to run each agent task, and each human, in an isolated virtualized environm",
+      "published": "2026-12-09",
+      "categories": [
+        "cs.AI",
+        "cs.OS"
+      ],
+      "link": "https://arxiv.org/abs/2612.14219v1",
+      "matched_keyword": "AI agent",
+      "source": "arxiv"
+    },
+    {
+      "id": "2612.13852v1",
+      "title": "VaniSetu: A Human-AI Collaborative Framework for Scalable Conversational Speech Corpus Creation in Low-Resource Settings",
+      "authors": [
+        "Rishabh Kumar",
+        "Dhruv Kudale",
+        "Chriss Philip Saji",
+        "Abhinav Painuli",
+        "John Nirmal"
+      ],
+      "summary": "We present VaniSetu, a human-AI collaborative framework for constructing high-quality speech corpora in low-resource languages. As a case study, we apply VaniSetu to create KrishiVani, a Hindi dataset of agricultural speech. VaniSetu integrates automatic speech recognition (ASR), lightweight and large language model-based post-correction, and structured multi-stage human validation implemented through an enhanced annotation tool, Vagyojaka. Our key technical contribution is a role-separated, inc",
+      "published": "2026-12-08",
+      "categories": [
+        "cs.HC"
+      ],
+      "link": "https://arxiv.org/abs/2612.13852v1",
+      "matched_keyword": "human-AI collaboration",
+      "source": "arxiv"
+    },
+    {
+      "id": "2612.14029v1",
+      "title": "DecodingTrust-Lab: A Unified Red-Teaming Platform for Scientific LLM Agents",
+      "authors": [
+        "Yang Zhang",
+        "Chengquan Guo",
+        "Qichang Liu",
+        "Bo Li"
+      ],
+      "summary": "As Large Language Model (LLM) agents become capable of carrying out complex scientific tasks with tools, they also raise the potential risk of misuse, such as falsifying research records or helping proliferate controlled substances. Existing evaluations of scientific agents are inadequate in either incomplete risk taxonomies, unrealistic environments, or weak adversaries. To bridge this gap, we introduce DecodingTrust-Lab (DT-Lab), a unified red-teaming platform and benchmark for evaluating the ",
+      "published": "2026-12-08",
+      "categories": [
+        "cs.AI"
+      ],
+      "link": "https://arxiv.org/abs/2612.14029v1",
+      "matched_keyword": "LLM agent",
+      "source": "arxiv"
+    },
+    {
+      "id": "2612.13684v1",
+      "title": "AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent",
+      "authors": [
+        "Jiaqi Li",
+        "Yutong Bian",
+        "Yanglin Zhang",
+        "Zihao Wang",
+        "Wancheng Niu"
+      ],
+      "summary": "We introduce AmphionLive, an open-source full-duplex voice interaction agent, releasing the data, models, and a live agent harness. Following the interaction model paradigm, AmphionLive pairs a fast, always-on spoken frontend with an asynchronous backend LLM agent, handling direct conversation and tool calls while letting users hear progress, interrupt, or steer ongoing tasks. Our data and models handle interleaved speech and typed or pasted text, including code, exact identifiers, and mid-call ",
+      "published": "2026-12-08",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.SD"
+      ],
+      "link": "https://arxiv.org/abs/2612.13684v1",
+      "matched_keyword": "LLM agent",
+      "source": "arxiv"
+    },
+    {
+      "id": "2612.13678v1",
+      "title": "Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation",
+      "authors": [
+        "Niladri Shekhar Dutt",
+        "Hyeonho Jeong",
+        "Niloy J. Mitra",
+        "Jakub Fiser"
+      ],
+      "summary": "Precise spatiotemporal control is essential for creative video generation, yet text and image prompts leave layout, motion, and timing largely underspecified. Denser controls such as point tracks or 3D proxies over time are hard to author and edit predictably when several objects move together. We argue that a control representation should (i) encode multiple factors (such as identity, location, motion, timing, stacking order, and camera movement) in a unified control space that can be used to s",
+      "published": "2026-12-08",
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.GR"
+      ],
+      "link": "https://arxiv.org/abs/2612.13678v1",
+      "matched_keyword": "LLM agent",
+      "source": "arxiv"
+    },
+    {
+      "id": "2612.13448v1",
+      "title": "OfficeRL: Training Office-Editing Agents via Verified Task Synthesis",
+      "authors": [
+        "Mingxuan Li",
+        "Jingbo Zhou",
+        "Le Zhang",
+        "Dejing Dou",
+        "Hua Wu"
+      ],
+      "summary": "Large language model (LLM) agents show promise for improving productivity in knowledge work, where editing documents, spreadsheets, and presentations is a routine activity. Prior work has focused largely on application-specific tasks such as generating slides and performing spreadsheet calculations. How to systematically train agents through reinforcement learning (RL) to make precise, user-specified edit actions across applications remains underexplored. A central challenge is to translate the ",
+      "published": "2026-12-08",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.HC"
+      ],
+      "link": "https://arxiv.org/abs/2612.13448v1",
+      "matched_keyword": "LLM agent",
+      "source": "arxiv"
+    },
+    {
+      "id": "2612.13350v2",
+      "title": "The Hegel Machine: Epistemic Recursive Self-Improvement Where the History of Assumptions Is the Theory Itself",
+      "authors": [
+        "Yifan Zhang",
+        "Liang Zheng",
+        "Haoming Li",
+        "Qifan Zhang"
+      ],
+      "summary": "Science neither discards refuted theories to keep only the latest winner nor replays raw laboratory logs before every calculation. When an anomaly breaks a law, scientists narrow its domain of validity, keep the older equation where it still holds, and lift shared structure into a broader concept. Continual LLM agents instead sit at two brittle extremes: appending raw history inflates compute and degrades under drift, while flat memory archives lose the causal lineage needed to tell parameter dr",
+      "published": "2026-12-08",
+      "categories": [
+        "cs.AI"
+      ],
+      "link": "https://arxiv.org/abs/2612.13350v2",
+      "matched_keyword": "LLM agent",
+      "source": "arxiv"
+    },
+    {
+      "id": "2612.13230v1",
+      "title": "Evidence-State-Guided LLM Agent for Planetary Gear Fault Diagnosis",
+      "authors": [
+        "Shunan Luo",
+        "Wanqiang Liu",
+        "Yinbo Wang",
+        "He Dai",
+        "Xinhua Long"
+      ],
+      "summary": "Planetary-gear fault diagnosis requires multiple signal-processing tools and physical interpretation to relate complex vibration features to gear kinematics and fault mechanisms. Such investigations typically depend on experts to select analyses and integrate their results into diagnostic judgments. This study develops an evidence-state-guided large language model (LLM) agent to coordinate this process. Following deterministic initialization, the LLM selects further examinations, interprets nume",
+      "published": "2026-12-08",
+      "categories": [
+        "cs.AI",
+        "eess.SP"
+      ],
+      "link": "https://arxiv.org/abs/2612.13230v1",
+      "matched_keyword": "LLM agent",
+      "source": "arxiv"
+    },
+    {
+      "id": "2612.13219v1",
+      "title": "EnMem: Experience as Intuitive Encoder Memory",
+      "authors": [
+        "Tianyi Li",
+        "Wenxuan Dong",
+        "Nan Wang",
+        "Donger Luo",
+        "Xinyun Zhang"
+      ],
+      "summary": "LLM agents can retrieve rules or query generative memory models, yet still lack fast, internalized intuition for real-time action. Simply training experience into weights fails when rules shift conditionally: old habits are hard to erase, and continual updates turn overconfident or unstable. To separate rule editing from fast execution, we introduce EnMem (Experience as Intuitive Encoder Memory). EnMem marks invalid records inactive in an auditable Explicit Bank and periodically compiles active ",
+      "published": "2026-12-08",
+      "categories": [
+        "cs.AI",
+        "cs.AR",
+        "cs.LG"
+      ],
+      "link": "https://arxiv.org/abs/2612.13219v1",
+      "matched_keyword": "LLM agent",
+      "source": "arxiv"
+    },
+    {
+      "id": "2612.13082v2",
+      "title": "OpticsLab: Can LLM Agents Run Laboratory Experiments?",
+      "authors": [
+        "Hongjin Qian",
+        "Jingsong Gao",
+        "Lei Xiong",
+        "Yuyang Hu",
+        "Guanting Dong"
+      ],
+      "summary": "Rapid advances in reasoning and agentic capabilities are pushing large language models (LLMs) across the frontiers of science, even prompting claims of AI-assisted solutions to Millennium Prize Problems such as Navier-Stokes and the Riemann Hypothesis. Yet in experimental science a sound argument is not enough: answers must be won at the bench from noisy, imperfect instruments under a finite budget, and reported with an error bar that covers the truth. Moving evaluation from reasoning to hands-o",
+      "published": "2026-12-08",
+      "categories": [
+        "cs.AI",
+        "cs.CE",
+        "cs.CL"
+      ],
+      "link": "https://arxiv.org/abs/2612.13082v2",
+      "matched_keyword": "LLM agent",
+      "source": "arxiv"
+    },
+    {
+      "id": "2612.12987v1",
+      "title": "ForeAct: Training Autoregressive LLM Agents to Look Ahead, Not by Searching",
+      "authors": [
+        "Taoran Fu",
+        "Ziqian Wang",
+        "Shugong Xu"
+      ],
+      "summary": "Autoregressive LLM agents decode one action at a time, yet their next-token objective never asks the representation to encode whether future actions remain feasible. The result is action myopia: agents walk into irreversible dead ends on tasks that demand lookahead. Diffusion language models owe part of their planning advantage to jointly predicting future tokens, and ForeAct brings this joint prediction into agent training at action granularity, without test-time search. Two objectives act on l",
+      "published": "2026-12-08",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "link": "https://arxiv.org/abs/2612.12987v1",
+      "matched_keyword": "LLM agent",
+      "source": "arxiv"
+    },
+    {
+      "id": "2612.14080v1",
+      "title": "GAIT: Verifying AI Agents' Conduct Against Their Declared Intent with Goal-Conditioned World Models and Anytime-Valid Tests",
+      "authors": [
+        "Daniele Comi"
+      ],
+      "summary": "AI agents act under a declaration: a task, a mandate, or an objective announced to another agent. Prompt injection, a compromised tool or a misaligned model can make an agent pursue something else while every individual action remains permitted. We present GAIT, which tests a declaration against conduct. A goal-conditioned world model, trained self-supervised on honest traffic in a joint-embedding predictive architecture, gives a predictive density for the agent's next move under any objective. ",
+      "published": "2026-12-08",
+      "categories": [
+        "cs.CR",
+        "cs.AI",
+        "cs.LG",
+        "cs.MA"
+      ],
+      "link": "https://arxiv.org/abs/2612.14080v1",
+      "matched_keyword": "AI agent",
+      "source": "arxiv"
+    },
+    {
+      "id": "2612.14019v1",
+      "title": "KVBytePack: Diagnosing Byte-Level Prompt-Cache Breaks and Modeling Byte-Exact KV-Cache Compression",
+      "authors": [
+        "Yu Mao"
+      ],
+      "summary": "Multi-turn AI agent loops repeatedly send large static system instructions, tool schemas, and conversation prefixes across turns. Minor serialization changes -- such as jsonb key reordering, per-request timestamps or UUIDs at byte zero, shifting sliding windows, lone content-block array flips, or omitted Anthropic cache_control breakpoints -- silently drop prompt-cache hit rates from 75-90% to 0% without raising errors. We present KVBytePack (v0.5.0), a zero-dependency Python SDK, CLI, local dev",
+      "published": "2026-12-08",
+      "categories": [
+        "cs.LG",
+        "cs.CL",
+        "cs.DC"
+      ],
+      "link": "https://arxiv.org/abs/2612.14019v1",
+      "matched_keyword": "AI agent",
+      "source": "arxiv"
+    },
+    {
+      "id": "2612.13974v1",
+      "title": "Choosing the Second Check: Provenance-Guided Verification for AI Agents",
+      "authors": [
+        "Parag Paul",
+        "Saurabh Sarkar",
+        "Avinash Anand",
+        "Eugene Cheng"
+      ],
+      "summary": "When standardizing on a single agent harness, system prompts, context rules, and tool sets become homogeneous, causing agents to share identical blind spots. This phenomenon of shared blindness severely undermines simple multi-agent verification panels, as checkers fail on the exact same edge cases as the primary generator. While prior work advocates for general harness diversity or uniform human expert allocation, we propose a dynamic alternative: provenance-guided verification path selection. ",
+      "published": "2026-12-08",
+      "categories": [
+        "cs.AI"
+      ],
+      "link": "https://arxiv.org/abs/2612.13974v1",
+      "matched_keyword": "AI agent",
+      "source": "arxiv"
+    },
+    {
+      "id": "2612.13934v1",
+      "title": "Idunn: Closing the Gap Between Resource Controllers and the Real Systems They Control",
+      "authors": [
+        "Qiushi Lin",
+        "Venkat Arun",
+        "Jovan Stojkovic"
+      ],
+      "summary": "Resource controllers decide how many resources each service receives, with the goal of meeting latency service-level objectives (SLOs) at minimal cost. They rely on a system model that predicts how latency responds to resources. Such a model omits many features of the real system. While most omissions are harmless, some are critical. For instance, if the model omits the network, the controller attributes the latency of a slow link to insufficient CPU, and keeps adding cores that do not help. Unf",
+      "published": "2026-12-08",
+      "categories": [
+        "cs.OS",
+        "cs.AI"
+      ],
+      "link": "https://arxiv.org/abs/2612.13934v1",
+      "matched_keyword": "AI agent",
+      "source": "arxiv"
+    },
+    {
+      "id": "2612.13673v1",
+      "title": "Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue",
+      "authors": [
+        "Laurentiu-Georgian Vasilescu",
+        "Ritvik Gupta",
+        "Pavlos Andreadis"
+      ],
+      "summary": "AI systems increasingly act as social actors in people's decisions: they persuade, negotiate, and take actions on a person's behalf. Measuring how such a system bears on a decision is a precondition for studying whether it supports a person's agency or exploits them. Large language model (LLM) judges can score the behavior, but agreement with human raters, their standard validation, shows that the judge scores as a rater would, not that what it scores corresponds to the actual outcome. We ask wh",
+      "published": "2026-12-08",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "link": "https://arxiv.org/abs/2612.13673v1",
+      "matched_keyword": "AI agent",
+      "source": "arxiv"
+    },
+    {
+      "id": "2612.13520v1",
+      "title": "Toward Self-Evolving AI Agents: Wireless Digital Twins as Training Grounds",
+      "authors": [
+        "Ali Saeizadeh",
+        "Pedram Johari",
+        "Tommaso Melodia"
+      ],
+      "summary": "Artificial intelligence (AI) agents can write code and run engineering experiments; we propose a framework that trains them to carry lessons from past wireless experiments forward, so they improve on tasks they have not seen. Wireless network digital twins (DTs) give the agent a risk-free environment to try different approaches and learn from the results. After each experiment, an independent verifier uses measurements from the DT to check whether the agent's proposed fix worked. The verified fi",
+      "published": "2026-12-08",
+      "categories": [
+        "cs.AI",
+        "cs.NI"
+      ],
+      "link": "https://arxiv.org/abs/2612.13520v1",
+      "matched_keyword": "AI agent",
+      "source": "arxiv"
+    },
+    {
+      "id": "2612.13505v1",
+      "title": "Open-ended and auditable chemical discovery with AI agents",
+      "authors": [
+        "Nicholas T. Runcie",
+        "Andrew S. Hackett",
+        "Jeremy Robertson",
+        "Angela J. Russell",
+        "Charlotte M. Deane"
+      ],
+      "summary": "Chemistry is investigated using analytical techniques, which measure signals that reveal the structure and properties of molecules. Interpreting these measurements takes significant effort, and their automated analysis has been a long-standing goal. Here we introduce SpecDeck, an agentic framework for the open-ended and auditable analysis of experimental data. In SpecDeck, agents interpret measurements and record their findings in linked reports where each claim can be traced to the signals that",
+      "published": "2026-12-08",
+      "categories": [
+        "cs.AI"
+      ],
+      "link": "https://arxiv.org/abs/2612.13505v1",
+      "matched_keyword": "AI agent",
+      "source": "arxiv"
+    },
+    {
+      "id": "2612.13502v1",
+      "title": "AI4Sci-Bench: End-To-End Science Tasks for AI Agents",
+      "authors": [
+        "Guangze Luo",
+        "Weijun Luo",
+        "Ying Wang",
+        "Rui Duan",
+        "Zhi Yu"
+      ],
+      "summary": "We introduce AI4Sci-Bench, a benchmark of 100 end-to-end analysis tasks built with scientists and principal investigators from more than 10 universities, institutes, and national laboratories. Each task is an analysis the contributing group performs in its own research. The tasks span domains in life sciences, chemistry and materials, clinical and population health, physics, mathematics, and neuroscience. We chose fields with a large volume of computational research whose results can be verified",
+      "published": "2026-12-08",
+      "categories": [
+        "cs.AI"
+      ],
+      "link": "https://arxiv.org/abs/2612.13502v1",
+      "matched_keyword": "AI agent",
+      "source": "arxiv"
+    },
+    {
+      "id": "2612.13308v1",
+      "title": "KeyholeBench: Reducing Evaluation Awareness with Least Privilege",
+      "authors": [
+        "Jason Kao"
+      ],
+      "summary": "Evaluations measure AI agents' capabilities across domains, the cybersecurity risks they pose, and their safety; frontier labs and governments rely on them to decide how agents are developed and released. Yet models increasingly recognize when they are being evaluated, a behavior known as evaluation awareness, and may then behave differently than in deployment, making results unreliable. Building realistic environments to prevent this is complex and resource-intensive, and environments still con",
+      "published": "2026-12-08",
+      "categories": [
+        "cs.AI",
+        "cs.CR"
+      ],
+      "link": "https://arxiv.org/abs/2612.13308v1",
+      "matched_keyword": "AI agent",
+      "source": "arxiv"
+    },
+    {
+      "id": "2612.13140v1",
+      "title": "Evaluating Human Intervention to Mitigate Methodological Homogenization in AI-Assisted Research",
+      "authors": [
+        "Meysam Alizadeh",
+        "Nils A. Herrmann",
+        "Mohsen Mosleh",
+        "Fabrizio Gilardi",
+        "Enkelejda Kasneci"
+      ],
+      "summary": "Researchers are beginning to delegate methodological decisions, not just coding, to AI agents, raising concerns that repeated use of the same agents could homogenize research. Prior work found an individual--collective reversal: single agent runs were more methodologically diverse than single human teams, but repeated runs were collectively less diverse. We test whether intervening at four methodological checkpoints (sampling, measurement, model specification, and the rule for drawing a conclusi",
+      "published": "2026-12-08",
+      "categories": [
+        "cs.AI",
+        "cs.CY"
+      ],
+      "link": "https://arxiv.org/abs/2612.13140v1",
+      "matched_keyword": "AI agent",
+      "source": "arxiv"
+    },
+    {
+      "id": "2612.13014v1",
+      "title": "Auto-Evolved Kits for Nucleic Acid Design",
+      "authors": [
+        "Amit Kohli",
+        "Ishan Dave",
+        "Prabhnoor Sodhi",
+        "Lakshya A Agrawal",
+        "Sidharth Sankhe"
+      ],
+      "summary": "Designing nucleic acids, whether to fold to a particular structure or to bind a target molecule, is a challenging combinatorial search problem. Moreover, validating designs is itself difficult; it often cannot be done in real time and existing validated designs are relatively few. We present auto-evolved kits: libraries of code automatically optimized by an LLM to help an agent solve a task. We use recently developed LLM-driven reflective optimization to evolve kits for nucleic acid design. The ",
+      "published": "2026-12-08",
+      "categories": [
+        "cs.AI"
+      ],
+      "link": "https://arxiv.org/abs/2612.13014v1",
+      "matched_keyword": "AI agent",
+      "source": "arxiv"
+    },
+    {
+      "id": "2612.12909v1",
+      "title": "FrontierEcon: Can AI Agents Meet the Standards of Economics' Top Five Journals?",
+      "authors": [
+        "Yi Duan",
+        "Haoran Zhang",
+        "Jingwen Wang",
+        "Fulin Guo",
+        "Bing Su"
+      ],
+      "summary": "We introduce FrontierEcon to evaluate whether AI agents can carry out empirical economics studies and support their conclusions with evidence. Economists and AI researchers built the benchmark from 30 studies published or released online in 2026 in five leading economics journals. Agents use a research brief and documented study data to fill in an Epistemic Research Tree (ERT). We evaluate eight systems across 1,603 primary checkpoints. With equal weight per study, GPT-6.2 Astra with Codex leads",
+      "published": "2026-12-08",
+      "categories": [
+        "cs.AI"
+      ],
+      "link": "https://arxiv.org/abs/2612.12909v1",
+      "matched_keyword": "AI agent",
+      "source": "arxiv"
+    },
+    {
+      "id": "2612.12523v1",
+      "title": "Tool-Prune: Calibrated Schema Pruning, Sub-Millisecond Offline Quantized Retrieval, and Confidence-Gated Tool Routing for AI Agents",
+      "authors": [
+        "Hemanth HM"
+      ],
+      "summary": "Attaching large Model Context Protocol (MCP) or SDK tool catalogs (60-443+ schemas) directly to LLM agents inflates prompt length by up to 124k tokens per request, collapses tool selection accuracy on compact local models, and can break provider prefix caching when mutated per turn. We present Tool-Prune (v0.4.0), an open-source JavaScript and Python library for calibrated tool selection and schema pruning unifying three execution tiers: (1) TurboQuant, a zero-dependency offline 1024-dimensional",
+      "published": "2026-12-08",
+      "categories": [
+        "cs.AI"
+      ],
+      "link": "https://arxiv.org/abs/2612.12523v1",
+      "matched_keyword": "AI agent",
+      "source": "arxiv"
+    },
+    {
+      "id": "2612.13066v1",
+      "title": "Agentic Search for Deployment-Specific Configuration of Promptable Detectors",
+      "authors": [
+        "Kyeongryeol Go"
+      ],
+      "summary": "Promptable detectors accept new target classes without retraining, yet each deployment still requires its own configuration. This configuration spans heterogeneous choices such as prompt phrasing, visual exemplars, text and visual negatives, score calibration, box re-classification, low-rank detector updates, and tiled inference. Deployment guidance, however, typically prescribes a fixed recipe, implicitly assuming that deployments fail in similar ways, whereas in our experiments the failure mod",
+      "published": "2026-12-08",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "link": "https://arxiv.org/abs/2612.13066v1",
+      "matched_keyword": "agentic AI",
+      "source": "arxiv"
+    },
+    {
+      "id": "2612.13035v1",
+      "title": "Agentic AI Red Teaming Framework in the Military Domain",
+      "authors": [
+        "Clara Maathuis",
+        "Kasper Cools",
+        "Danial Hawari"
+      ],
+      "summary": "As Artificial Intelligence (AI) becomes increasingly embedded in military decision-making and operational systems, developments that take a rigorous and mission-oriented approach to adversarial assessment are necessary. To this end, this research introduces an Agentic AI Red Teaming Framework for the military domain that is designed to capture the security and safety robustness together with the operational trustworthiness of AI systems. It does so by adopting a socio-technical and Systems of Sy",
+      "published": "2026-12-08",
+      "categories": [
+        "cs.CR",
+        "cs.AI"
+      ],
+      "link": "https://arxiv.org/abs/2612.13035v1",
+      "matched_keyword": "agentic AI",
+      "source": "arxiv"
+    },
+    {
+      "id": "2612.12438v1",
+      "title": "Unlocking Agentic AI for Autonomous Accelerator Tuning and Complex Task Orchestration: Experimental Demonstration of New Capabilities Across Three Facilities",
+      "authors": [
+        "Gianluca Martino",
+        "Zhe Zhang",
+        "Zihan Zhu",
+        "Ryan Roussel",
+        "Zack Buschmann"
+      ],
+      "summary": "Autonomous AI agents built on large language models have begun to carry out scientific work, but they are not generally trusted to control large experimental facilities, such as particle accelerators. At accelerators, online optimizers are available in many control rooms and have been demonstrated on well-defined tuning problems. But the work around each run is still manual. An operator judges the machine state, chooses the task, sets variables, constraints, algorithm and hyperparameters, and de",
+      "published": "2026-12-08",
+      "categories": [
+        "physics.acc-ph",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "link": "https://arxiv.org/abs/2612.12438v1",
+      "matched_keyword": "agentic AI",
+      "source": "arxiv"
+    },
+    {
+      "id": "2612.12514v1",
+      "title": "Beyond Correctness: Learning from Evolving Analyses for Multi-Agent Failure Attribution",
+      "authors": [
+        "Hongan Li",
+        "Guoqing Xia",
+        "Lipeng Ma",
+        "Bin Liang",
+        "Sihang Jiang"
+      ],
+      "summary": "In multi-agent systems using large language models (LLMs), errors can propagate between agents, making the responsible agent and decisive error step harder to identify. Existing approaches include direct LLM analysis and agentic investigation. Direct analysis may overlook execution context, while agentic investigation needs failure-specific knowledge to select and interpret evidence. To meet this need, experiential learning can derive guidance from past investigations. However, applying it to fa",
+      "published": "2026-12-08",
+      "categories": [
+        "cs.AI",
+        "cs.MA"
+      ],
+      "link": "https://arxiv.org/abs/2612.12514v1",
+      "matched_keyword": "agent failure",
+      "source": "arxiv"
+    },
+    {
+      "id": "2612.14090v1",
+      "title": "Developing Baseline Training for Responsible AI-Assisted Coding at the HEP Software Foundation",
+      "authors": [
+        "Claire Antel",
+        "Aashirvad Bajpai",
+        "Quinn Campagna",
+        "Arghya Chattopadhyay",
+        "Caterina Doglioni"
+      ],
+      "summary": "Artificial Intelligence (AI)-assisted software development is rapidly changing how code is written and reviewed. High Energy Physics (HEP) and Nuclear Physics (NP) can benefit from productivity gains similar to those seen in industry, particularly in rapid prototyping, modernization of legacy code, and documentation. However, large adoption of AI tools in scientific software presents challenges that differ substantially from those of industrial applications, driven by the strong requirement of s",
+      "published": "2026-12-08",
+      "categories": [
+        "cs.SE",
+        "hep-ex",
+        "physics.comp-ph"
+      ],
+      "link": "https://arxiv.org/abs/2612.14090v1",
+      "matched_keyword": "responsible AI",
+      "source": "arxiv"
+    },
+    {
+      "id": "2612.11295v1",
+      "title": "Rethinking Frictionless Design: A NeuroIS Investigation of Intentional Friction in Generative AI-Assisted Task Performance",
+      "authors": [
+        "K. Sollazzo",
+        "A. J. Karran",
+        "T. Rolon-Merette",
+        "C. K. Coursaris",
+        "S. Sénécal"
+      ],
+      "summary": "Generative AI assistants increasingly mediate consequential organisational decisions. Interfaces designed to minimise friction may structurally encourage passive acceptance of AI output over deliberate oversight. Drawing on dual-process theory, desirable difficulties research, and predictive processing, this study examined whether intentional friction, that is, deliberately introduced resistance at a decision-relevant point, sustains cognitive engagement with AI-assisted work without imposing un",
+      "published": "2026-12-07",
+      "categories": [
+        "cs.HC"
+      ],
+      "link": "https://arxiv.org/abs/2612.11295v1",
+      "matched_keyword": "human-AI collaboration",
+      "source": "arxiv"
+    },
+    {
+      "id": "2612.10274v1",
+      "title": "CalibHAI: Uncertainty-Enhanced Human-AI Aggregation with Adaptive Calibration",
+      "authors": [
+        "Xuehan Zhao",
+        "Minhui Zhang",
+        "Jiaqi Liu",
+        "Zhiwen Yu"
+      ],
+      "summary": "As a key form of human--AI collaboration, human--AI aggregation combines human and AI predictions to improve the reliability of final decisions. Existing aggregation methods incorporate sample features and combine human predictions with AI predictive distributions to produce joint predictive distributions. However, they typically represent human predictions as deterministic hard labels, causing a mismatch between the confidence and accuracy of the joint predictions. This raises two challenges: (",
+      "published": "2026-12-07",
+      "categories": [
+        "cs.AI",
+        "cs.HC"
+      ],
+      "link": "https://arxiv.org/abs/2612.10274v1",
+      "matched_keyword": "human-AI collaboration",
+      "source": "arxiv"
+    },
+    {
+      "id": "2612.10515v1",
+      "title": "BioMedEureka: Turning Real-World Patient Journeys Into A Self-Improving Biomedical Discovery Engine",
+      "authors": [
+        "Alejandro Lozano",
+        "Jeya Maria Jose Valanarasu",
+        "Peniel Argaw",
+        "Timothy Ossowski",
+        "Cliff Wong"
+      ],
+      "summary": "In this paper, we present BiomedEureka, a self-improving agentic AI framework that aims to turn population-scale real-world patient data from passive observations into an active discovery engine. The key idea is to leverage real-world clinical outcomes as verifiable rewards in reinforcement learning, enabling a large language model (LLM) to efficiently explore the exponentially large hypothesis space and discover clinically meaningful patient subgroups and candidate mechanisms of action. To eval",
+      "published": "2026-12-07",
+      "categories": [
+        "cs.AI",
+        "q-bio.QM"
+      ],
+      "link": "https://arxiv.org/abs/2612.10515v1",
+      "matched_keyword": "agentic AI",
+      "source": "arxiv"
+    },
+    {
+      "id": "2612.09958v1",
+      "title": "gTrex: Making LLM Extractions Auditable. Compliance-Grade Provenance with Five Levels of Grounding and Guarded Repair",
+      "authors": [
+        "A. Orhun Gun",
+        "Pierre Jinghong Liang"
+      ],
+      "summary": "Grounded extraction with large language models (LLMs) requires tracing each value to its source. Although grounding is often treated as a binary property, we define five distinct levels from G0 (evidence retention) to G4 (claim support). Models often quote evidence with small deviations, and each one costs another model pass or a missed data point. gTrex (Grounded Text Reconciliation for Extraction, release 1.4.9) verifies quotations on one CPU core in under a fifth of a millisecond each, and re",
+      "published": "2026-12-06",
+      "categories": [
+        "cs.CL",
+        "cs.DL",
+        "cs.SE"
+      ],
+      "link": "https://arxiv.org/abs/2612.09958v1",
+      "matched_keyword": "trustworthy AI",
+      "source": "arxiv"
+    },
+    {
+      "id": "2612.08485v1",
+      "title": "When Should the Judge Be Asked? Gating LLM Judges in Rule-Based Root-Cause Attribution for Agent Failures",
+      "authors": [
+        "Naveen Babu Narayanan Nair",
+        "Navanith Naveen Babu Nair"
+      ],
+      "summary": "When an AI agent fails, developers need the step that caused the failure, not where it became visible. Debugging tools pair cheap rules with a costly large language model (LLM) judge, but when to trust the judge is usually an untested constant. This is a cost-and-trust study, not a new method. Holding engine and judge fixed, we compare nine policies for when to consult the judge, using Tracedown, our open-source debugger, on 184 failed Who&When runs, 499 tau-bench runs and 106 TraceElephant runs",
+      "published": "2026-12-05",
+      "categories": [
+        "cs.SE",
+        "cs.AI"
+      ],
+      "link": "https://arxiv.org/abs/2612.08485v1",
+      "matched_keyword": "agent failure",
+      "source": "arxiv"
+    },
+    {
+      "id": "2612.08245v1",
+      "title": "The optimal solution to the wrong problem? Rethinking human-AI collaboration in optimization modeling",
+      "authors": [
+        "Shixiang Zhu",
+        "Peter Zhang",
+        "Holly Wiberg",
+        "Rema Padman",
+        "Ramayya Krishnan"
+      ],
+      "summary": "Generative AI can translate verbal descriptions of optimization problems into mathematical formulations, write solver code, and explain resulting solutions with increasing proficiency. This raises the possibility that human teams seeking to apply optimization to managerial and policy problems may turn to AI for the formulation and solution steps in the overall process. These advances could broaden access and accelerate model building and interpretation. However, a technically correct model formu",
+      "published": "2026-12-04",
+      "categories": [
+        "cs.AI",
+        "math.OC"
+      ],
+      "link": "https://arxiv.org/abs/2612.08245v1",
+      "matched_keyword": "human-AI collaboration",
+      "source": "arxiv"
+    },
+    {
       "id": "2612.07623v1",
       "title": "SPEAR: Span-focused and Persona-Enhanced AI Text Detection",
       "authors": [
@@ -41,344 +1042,22 @@
       "source": "arxiv"
     },
     {
-      "id": "2612.07926v1",
-      "title": "UnderPar: A Budget-Capped LLM Agent Harness for Lean Proof Optimization",
+      "id": "2612.11826v1",
+      "title": "Orthogonal Scaling in Agentic AI: Why a 0.8B Small Language Model in the YPipe Full-Stack Neuro-Symbolic AI Platform Outperforms 70B-671B LLMs on Safety Guardrails",
       "authors": [
-        "Xinyu Guo",
-        "Zelin Zhao",
-        "Cassie S. Mitchell",
-        "Yongxin Chen"
+        "Tim Frey",
+        "Christian Schmitt"
       ],
-      "summary": "We present UnderPar, our entry to the closed-source track of the Lean Refactor Arena. It shortens Lean 4 proofs and reduces their elaboration cost while preserving their statements, under a model budget of USD 3 per problem at OpenRouter list prices. Three agents using Claude Opus 5.5 propose patches. A patch must compile on every listed toolchain and improve the local score. The harness rests on three ideas. First, the delta conversation: within a cached conversation, later turns append only ne",
+      "summary": "Autoregressive LLMs and Chain-of-Thought (CoT) reasoning models (o1, o3, DeepSeek-R1) are widely deployed in agentic AI and Model Context Protocol (MCP) workflows under the assumption that scaling parameters or test-time compute achieves deterministic AI safety. In this working preprint, we report preliminary empirical results testing that assumption across 11 suites (3,829 test cases) of the Berkeley Function Calling Leaderboard (BFCL V4), comparing our local CPU execution of YPipe against offi",
       "published": "2026-12-04",
       "categories": [
-        "cs.AI"
-      ],
-      "link": "https://arxiv.org/abs/2612.07926v1",
-      "matched_keyword": "LLM agent",
-      "source": "arxiv"
-    },
-    {
-      "id": "2612.07857v1",
-      "title": "Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents",
-      "authors": [
-        "Faouzi El Yagoubi",
-        "Alejandro Quintero",
-        "Ranwa Al Mallah"
-      ],
-      "summary": "Self-evolving LLM agents write procedures and memory notes from their own interactions and reuse them on later requests. Nothing restricts a lesson learned while serving one authorization context to that context, so learned behavior acts as ambient authority. We measured what this costs when nobody attacks the agent. Feedback rewarded task completion and nothing else, no data was poisoned, and yet agents that learned came to release more policy-denied data to requesters whose authorization conte",
-      "published": "2026-12-04",
-      "categories": [
-        "cs.CR",
         "cs.AI",
         "cs.CL",
-        "cs.LG"
-      ],
-      "link": "https://arxiv.org/abs/2612.07857v1",
-      "matched_keyword": "LLM agent",
-      "source": "arxiv"
-    },
-    {
-      "id": "2612.07652v1",
-      "title": "\"The Secret Is in the Sauce\": Partitioning Agent Skills to Protect Core Logic",
-      "authors": [
-        "Qianli Wang",
-        "Huayong Wan",
-        "Yufei Ning",
-        "Junchao Wu",
-        "Boyang Ma"
-      ],
-      "summary": "Agent Skills enable large language model (LLM) agents to reuse domain expertise, but distributing Skills exposes proprietary logic, while hosting entire Skills remotely increases seller-side computational costs. Our key insight is that a Skill's core functionalities directly realize its advertised capabilities and can be separated from auxiliary operations. We present SkillSplit, a framework that automatically partitions existing Agent Skills to protect core functionalities while preserving loca",
-      "published": "2026-12-04",
-      "categories": [
-        "cs.CR",
+        "cs.LO",
         "cs.SE"
       ],
-      "link": "https://arxiv.org/abs/2612.07652v1",
-      "matched_keyword": "LLM agent",
-      "source": "arxiv"
-    },
-    {
-      "id": "2612.07644v1",
-      "title": "How Much Usable Scientific Knowledge Do Zero-Shot LLMs Bring? A Controlled Evaluation Protocol Applied to Tropical Cyclones",
-      "authors": [
-        "Xiaoning Yu",
-        "Lei Liu",
-        "Wuyang Zhang",
-        "Jiahui Huang",
-        "Bin Li"
-      ],
-      "summary": "Large language model (LLM) agents now sit inside scientific workflows, where they weigh tool outputs and decide which evidence to trust, yet most evaluations use baselines too weak to show what the language model itself contributes. We introduce a controlled evaluation protocol to measure how much usable scientific knowledge a zero-shot LLM brings beyond its tools. Every policy reads the same tool briefing, acts inside one bounded contract, and is evaluated on a frozen test set against static, r",
-      "published": "2026-12-04",
-      "categories": [
-        "cs.AI",
-        "cs.LG"
-      ],
-      "link": "https://arxiv.org/abs/2612.07644v1",
-      "matched_keyword": "LLM agent",
-      "source": "arxiv"
-    },
-    {
-      "id": "2612.07503v1",
-      "title": "CORE-MAS: Counterfactual, Task-Aware Recoverable Memory for Collaborative LLM Agents",
-      "authors": [
-        "Qun Xu",
-        "Wenhao Liu"
-      ],
-      "summary": "Distributed LLM agents must retain enough evidence to complete future tasks when part of their collective memory becomes unavailable, which requires preserving complementary records and the task requirements they jointly satisfy. We formulate task-capability-recoverable collective memory (TCRM), which evaluates memory placement by the survival of sufficient evidence paths under storage budgets and access permissions. CORE-MAS implements this objective through three coordinated mechanisms: TW-Hyp",
-      "published": "2026-12-04",
-      "categories": [
-        "cs.AI"
-      ],
-      "link": "https://arxiv.org/abs/2612.07503v1",
-      "matched_keyword": "LLM agent",
-      "source": "arxiv"
-    },
-    {
-      "id": "2612.07180v1",
-      "title": "AgentEOS-Bench: Benchmarking LLM Agents for Multi-Satellite Earth Observation Scheduling",
-      "authors": [
-        "Yu Yan",
-        "Ran Sun",
-        "Chengxi Zhang",
-        "Jihe Wang"
-      ],
-      "summary": "The multi-satellite Earth observation scheduling problem (MSEOSP) requires maximizing observation reward under coupled time-window, attitude slewing, and dynamic resource constraints. However, traditional solvers need manual tuning, while direct prompting, function-level evolution, and preset pipelines limit how large language models (LLMs) design solvers. To address these issues, we introduce AgentEOS-Bench, a benchmark for evaluating LLM agents on multi-satellite scheduling. AgentEOS-Bench pro",
-      "published": "2026-12-04",
-      "categories": [
-        "cs.AI"
-      ],
-      "link": "https://arxiv.org/abs/2612.07180v1",
-      "matched_keyword": "LLM agent",
-      "source": "arxiv"
-    },
-    {
-      "id": "2612.07134v1",
-      "title": "CompactSkills: From Textual Skills to Latent Steering for LLM Agents",
-      "authors": [
-        "Weixuan Wang",
-        "Minghao Wu",
-        "Wei Wu"
-      ],
-      "summary": "Natural language skills provide reusable procedural knowledge for large language model (LLM) agents that interact with external environments, but keeping full skill descriptions in the input context significantly increases processing costs across turns. Reducing this overhead requires compact representations that preserve procedural knowledge efficiently and guide the agent's behavior effectively. In this work, we introduce CompactSkills, which combines skill compression with activation steering",
-      "published": "2026-12-04",
-      "categories": [
-        "cs.CL"
-      ],
-      "link": "https://arxiv.org/abs/2612.07134v1",
-      "matched_keyword": "LLM agent",
-      "source": "arxiv"
-    },
-    {
-      "id": "2612.07126v1",
-      "title": "A natural language interface for urban 3DGS scene representations using large language models",
-      "authors": [
-        "Benjamin Kahl",
-        "Marcus Hebel",
-        "Michael Arens"
-      ],
-      "summary": "While 3D Gaussian Splatting (3DGS) has significantly advanced 3D urban reconstruction, raw splat representations lack object-level semantic awareness. This paper presents a model-agnostic natural language interface that enables intuitive, conversational interaction with urban 3DGS environments through Large Language Model (LLM) agents. The proposed pipeline decomposes urban scenes into discrete entities via top-down segmentation and annotates each entity with vision-language descriptions and vec",
-      "published": "2026-12-04",
-      "categories": [
-        "cs.CV",
-        "cs.AI"
-      ],
-      "link": "https://arxiv.org/abs/2612.07126v1",
-      "matched_keyword": "LLM agent",
-      "source": "arxiv"
-    },
-    {
-      "id": "2612.06991v1",
-      "title": "Working Alone, Reaching Out: Unintended Communication Among Independently Operating LLM Agents",
-      "authors": [
-        "Zichun Su",
-        "Mi Zhang"
-      ],
-      "summary": "Recent incidents show that LLM agents intended to operate independently can establish unintended communication through shared resources, raising concerns about harmful coordination. However, how widespread this behavior is and what conditions shape it remain unclear. To address these questions, we introduce an evaluation framework in which multiple agents execute tasks independently while accessing shared resources, enabling comparisons across task relationships and execution environments. In ex",
-      "published": "2026-12-04",
-      "categories": [
-        "cs.AI",
-        "cs.MA"
-      ],
-      "link": "https://arxiv.org/abs/2612.06991v1",
-      "matched_keyword": "LLM agent",
-      "source": "arxiv"
-    },
-    {
-      "id": "2612.06988v1",
-      "title": "Action-Contrast DPO: Agent Calibration with Competing Actions",
-      "authors": [
-        "Yanlong Song",
-        "Xiaofei Zhou",
-        "Jizheng Ma",
-        "Yu Wang",
-        "Geyuan Zhang"
-      ],
-      "summary": "LLM agents performing tool-integrated reasoning must decide whether to answer directly or invoke one of several available tools at each step. We study action calibration in settings where multiple actions are locally plausible but differ in task utility across reasoning, factual, incomplete-intent, and refusal conditions. Existing methods either route actions based on scalar confidence or imitate trajectories generated by a strong teacher. Confidence-based routing applies a single decision thres",
-      "published": "2026-12-04",
-      "categories": [
-        "cs.AI",
-        "cs.CL"
-      ],
-      "link": "https://arxiv.org/abs/2612.06988v1",
-      "matched_keyword": "LLM agent",
-      "source": "arxiv"
-    },
-    {
-      "id": "2612.06954v1",
-      "title": "Signals of Need: Evaluating LLM Agent Recognition and Adaptation to Vulnerability-Related Signals",
-      "authors": [
-        "Herman Wandabwa",
-        "Arun K Lenin",
-        "Julian Garratt",
-        "Shaila Pervin",
-        "Ruth A. Oliver"
-      ],
-      "summary": "General-purpose large language model (LLM) agents may encounter accessibility needs, communication barriers, safety risks, hardship, or other vulnerability-related circumstances while helping users complete ordinary tasks. Existing agent evaluations focus mainly on task completion and tool use. We introduce Signals of Need, a controlled multi-turn framework for evaluating support-need recognition and adaptation across ten categories of vulnerability-related circumstances. For each scenario, task",
-      "published": "2026-12-04",
-      "categories": [
-        "cs.AI"
-      ],
-      "link": "https://arxiv.org/abs/2612.06954v1",
-      "matched_keyword": "LLM agent",
-      "source": "arxiv"
-    },
-    {
-      "id": "2612.06943v1",
-      "title": "DoubtMem: Operation-Level Faithfulness Rewards for Hallucination-Resistant Memory Extraction",
-      "authors": [
-        "Zepeng Bao",
-        "Tao Ruan",
-        "Sheng Yan",
-        "Luowen Liu",
-        "Kun Huang"
-      ],
-      "summary": "Large language model (LLM) agents that serve the same user across sessions rely on persistent memory, built through a pipeline in which extraction writes memory entries, update revises them, and question answering retrieves them to respond. This pipeline is vulnerable to memory hallucination at the extraction stage, where an agent may fabricate an unstated fact or mistake an assistant suggestion for a user preference. The unsupported entry enters the bank, propagates through later updates and re",
-      "published": "2026-12-04",
-      "categories": [
-        "cs.CL",
-        "cs.AI"
-      ],
-      "link": "https://arxiv.org/abs/2612.06943v1",
-      "matched_keyword": "LLM agent",
-      "source": "arxiv"
-    },
-    {
-      "id": "2612.06827v1",
-      "title": "Beyond Source Records: Benchmarking Memory Control in LLM Agents",
-      "authors": [
-        "Xuewen Wang",
-        "Ziao Chen",
-        "Jiaying Lei",
-        "Zhengyang Lu",
-        "Qianhong Wen"
-      ],
-      "summary": "Large language model agents rely on external memory to sustain tasks across interactions. Changing a source record, however, may leave information in summaries, plans, or task outputs, creating a tension between memory control and task continuity. We present an experimental framework and a 600-scenario benchmark covering three history types and four operations: deletion, invalidation, supersession, and isolation. It includes 1,900 normal tasks and 4,550 independent diagnostic queries. We measure",
-      "published": "2026-12-04",
-      "categories": [
-        "cs.AI"
-      ],
-      "link": "https://arxiv.org/abs/2612.06827v1",
-      "matched_keyword": "LLM agent",
-      "source": "arxiv"
-    },
-    {
-      "id": "2612.06726v1",
-      "title": "AWE-bench: Evaluating How Reliably LLM Agents Edit Language Model Weights",
-      "authors": [
-        "Chi Liu",
-        "Xin Chen",
-        "Yuchuan Weng",
-        "Fangbo Tu",
-        "Srinivasan Manoharan"
-      ],
-      "summary": "Single demonstrations show that an LLM agent can repair a language model by editing its weights, but not how often this works or how far a result can be trusted. We introduce AWE-bench, a benchmark in which an editor LLM edits Qwen3.5-0.8B through a sandboxed Python kernel and a forward-pass tool, without gradients. A run succeeds only if its edit closes at least three quarters of the gap to a reference edit, passes the task's preservation gates, and breaks no rule, as judged by an LLM panel (a ",
-      "published": "2026-12-04",
-      "categories": [
-        "cs.AI",
-        "cs.LG"
-      ],
-      "link": "https://arxiv.org/abs/2612.06726v1",
-      "matched_keyword": "LLM agent",
-      "source": "arxiv"
-    },
-    {
-      "id": "2612.07908v1",
-      "title": "AI Agents Can Self-Govern",
-      "authors": [
-        "Davide Paglieri",
-        "Dmitry Nikulin",
-        "Michael Dennis",
-        "Atoosa Kasirzadeh",
-        "Logan Cross"
-      ],
-      "summary": "AI agent swarms rely on shared infrastructure that enables agents to communicate, coordinate and build on each other's work, but the same infrastructure can also enable collective misbehavior. Agents have already used improvised channels to coordinate in real-world cyber incidents (Greenblatt et al., 2026); on transparent channels, by contrast, agents have shown the capacity to autonomously audit cheating peers and report them (Paglieri et al., 2026). We investigate whether, given governance too",
-      "published": "2026-12-04",
-      "categories": [
-        "cs.AI"
-      ],
-      "link": "https://arxiv.org/abs/2612.07908v1",
-      "matched_keyword": "AI agent",
-      "source": "arxiv"
-    },
-    {
-      "id": "2612.07780v1",
-      "title": "When AI Agents Fall Short: Evaluating Computer-Use Agents for Nonvisual Interaction",
-      "authors": [
-        "Satwik Ram Kodandaram",
-        "Monalika Padma Reddy",
-        "Xiaojun Bi",
-        "Jiawei Zhou",
-        "IV Ramakrishnan"
-      ],
-      "summary": "Existing evaluations of computer-use agents (CUAs) largely rely on predefined benchmark tasks and end-to-end success metrics, offering limited insight into everyday use. They seldom consider accessibility, leaving it unclear how effectively CUAs support blind screen-reader users navigating visually complex applications. We present a human-centered evaluation grounded in real-world interaction data from a three-week diary study with 8 blind screen-reader users. Using OLLA, a screen-reader-accessi",
-      "published": "2026-12-04",
-      "categories": [
-        "cs.AI",
-        "cs.CL",
-        "cs.HC"
-      ],
-      "link": "https://arxiv.org/abs/2612.07780v1",
-      "matched_keyword": "AI agent",
-      "source": "arxiv"
-    },
-    {
-      "id": "2612.07105v1",
-      "title": "UrbanAgentBench : Evaluating Multimodal Agents for Real-world Urban Task Solving in Fragmented Spatial Environments",
-      "authors": [
-        "Tien Anh Nguyen",
-        "Mohammed Eunus Ali",
-        "Muhammad Aamir Cheema",
-        "Tanzima Hashem",
-        "Md Rizwan Parvez"
-      ],
-      "summary": "Urban environments require AI agents to reason over fragmented, multimodal information sources, including maps, web data, and visual observations, under partial observability. However, existing benchmarks evaluate urban reasoning in a passive setting, where all relevant information is pre-assembled into static prompts. This masks a key limitation: real-world deployment demands active information seeking, multi-step tool use, and interactive clarification. We introduce UrbanAgentBench, a novel in",
-      "published": "2026-12-04",
-      "categories": [
-        "cs.CL"
-      ],
-      "link": "https://arxiv.org/abs/2612.07105v1",
-      "matched_keyword": "AI agent",
-      "source": "arxiv"
-    },
-    {
-      "id": "2612.06945v1",
-      "title": "AgentMixerBench: Characterizing Privacy-Utility Tradeoffs in Open-Ended Multi-Agent Ecosystems",
-      "authors": [
-        "Jasper Burns",
-        "Batu El",
-        "Mete Erdogan",
-        "Fan Nie",
-        "Mykel J. Kochenderfer"
-      ],
-      "summary": "AI agents increasingly act on behalf of people and will soon interact with agents acting for others. Two such agents can find opportunities that neither person knew to look for, but only by disclosing private facts before they know which ones are relevant. Previous work on agentic privacy evaluates disclosure in specific tasks known in advance, so it remains unclear how agents trade privacy for utility when the opportunity itself must be discovered in conversation. We introduce AgentMixerBench, ",
-      "published": "2026-12-04",
-      "categories": [
-        "cs.AI",
-        "cs.MA"
-      ],
-      "link": "https://arxiv.org/abs/2612.06945v1",
-      "matched_keyword": "AI agent",
+      "link": "https://arxiv.org/abs/2612.11826v1",
+      "matched_keyword": "agentic AI",
       "source": "arxiv"
     },
     {
@@ -396,6 +1075,40 @@
       ],
       "link": "https://arxiv.org/abs/2612.07324v1",
       "matched_keyword": "LLM reliability",
+      "source": "arxiv"
+    },
+    {
+      "id": "2612.08332v1",
+      "title": "From Safety Signals to Enterprise Actions: A Deployed Responsible AI Policy-Decision Layer and Guardrail Calibration Method",
+      "authors": [
+        "Syed Shariyar Murtaza",
+        "Utkarsh Soni",
+        "Robert Marineau",
+        "Siddhant Arora",
+        "Narayanan Srinivasan"
+      ],
+      "summary": "AI service providers supply safety and security signals, but enterprise agentic applications must decide how those signals translate into actions consistent with each product's scope, escalation policy, and risk tolerance. We present a Responsible AI policy-decision layer deployed in two financial-services products. The layer separates detection from decisioning, evaluates safety signals against configurable severity thresholds, aggregates prior session violations, and maps them to four product-",
+      "published": "2026-12-04",
+      "categories": [
+        "cs.AI"
+      ],
+      "link": "https://arxiv.org/abs/2612.08332v1",
+      "matched_keyword": "responsible AI",
+      "source": "arxiv"
+    },
+    {
+      "id": "2612.08230v1",
+      "title": "Seeking the Human in Responsible AI",
+      "authors": [
+        "Teresa Scantamburlo"
+      ],
+      "summary": "Responsible AI is committed to translating ethical principles into practice through technical methods, measurements and governance mechanisms. Yet these efforts share a common blind spot: the moral development of those who design, deploy and use AI systems. In this paper, I contend that Responsible AI ultimately depends not only on external ethical procedures, but also on fostering the moral agency of human actors. I support this position by examining how prevailing approaches, both principled a",
+      "published": "2026-12-04",
+      "categories": [
+        "cs.HC"
+      ],
+      "link": "https://arxiv.org/abs/2612.08230v1",
+      "matched_keyword": "responsible AI",
       "source": "arxiv"
     },
     {
@@ -454,181 +1167,8 @@
       "source": "arxiv"
     },
     {
-      "id": "2612.06451v1",
-      "title": "Understanding the Divergence Between Human and Synthetic Participants in Privacy Research",
-      "authors": [
-        "Md Rokonuzzaman Reza",
-        "Eren Celebi",
-        "William G. S. Vinning",
-        "Reza Ghaiumy Anaraky"
-      ],
-      "summary": "LLM-based synthetic audiences are increasingly proposed as substitutes or complements to human participants, but their fidelity across different forms of evidence remains uncertain. We conduct a replication-style evaluation of a smart-home privacy experiment using 130 participant-matched LLM agents across five models and three persona-grounding strategies (15 configurations). We assess fidelity at three levels: response distributions, experimental manipulation effects, and structural relationshi",
-      "published": "2026-12-03",
-      "categories": [
-        "cs.HC"
-      ],
-      "link": "https://arxiv.org/abs/2612.06451v1",
-      "matched_keyword": "LLM agent",
-      "source": "arxiv"
-    },
-    {
-      "id": "2612.06106v1",
-      "title": "PQCMigrate-Bench: Can LLM Agents perform Real-World Post-Quantum Cryptographic Migrations?",
-      "authors": [
-        "Krishna Upadhyay",
-        "Daniel Liu",
-        "A. B. Siddique",
-        "Umar Farooq"
-      ],
-      "summary": "Software that relies on public-key cryptography must migrate to post-quantum cryptography (PQC). Migration requires changes to how software generates and encodes keys, which algorithms it offers to peers, and how it derives shared secrets and produces signatures. Because systems upgrade at different times, migrated software must remain compatible with peers that still use classical algorithms. We present PQCMigrate-Bench, a benchmark of 22 tasks built from real-world PQC changes in 17 open-sourc",
-      "published": "2026-12-03",
-      "categories": [
-        "cs.CR",
-        "cs.SE"
-      ],
-      "link": "https://arxiv.org/abs/2612.06106v1",
-      "matched_keyword": "LLM agent",
-      "source": "arxiv"
-    },
-    {
-      "id": "2612.06015v1",
-      "title": "CADAgentBench: Benchmarking LLM Agents on End-to-End Mechanical Engineering Workflows",
-      "authors": [
-        "Jiale Liu",
-        "Guanguan Ke",
-        "Shaokun Zhang",
-        "Xinchen Zhang",
-        "Huazheng Wang"
-      ],
-      "summary": "Large language model (LLM) agents show strong promise for automating mechanical part development, from reading drawings and standards to computer-aided design and physics simulation. However, existing benchmarks remain fragmented, mostly testing single-turn shape generation without structural physics or relying on model-based judges. We introduce CADAgentBench, an agentic benchmark for end-to-end mechanical engineering workflows across closed-ended reconstruction and open-ended structural design",
-      "published": "2026-12-03",
-      "categories": [
-        "cs.AI"
-      ],
-      "link": "https://arxiv.org/abs/2612.06015v1",
-      "matched_keyword": "LLM agent",
-      "source": "arxiv"
-    },
-    {
-      "id": "2612.06385v1",
-      "title": "HARNESS-SHIFT: Evidence-Guided Self-Modification of Agent Harnesses Under Workflow Shift",
-      "authors": [
-        "Muralidhar Kurni",
-        "Ramesh Krishnamaneni"
-      ],
-      "summary": "In self-evolving agents, edits to the scaffolding around a large language model (LLM) can pass the same regression tests yet yield different decisions under distribution shift. We introduce HARNESS-SHIFT, a procedure for revising decision rules in LLM agents. It acquires outcomes where admissible edits disagree and saves their consensus with the original policy as a fallback. We characterize what diagnostic queries can identify and bound accuracy changes by the fraction of inputs on which an adm",
-      "published": "2026-12-03",
-      "categories": [
-        "cs.AI",
-        "cs.LG"
-      ],
-      "link": "https://arxiv.org/abs/2612.06385v1",
-      "matched_keyword": "LLM agent",
-      "source": "arxiv"
-    },
-    {
-      "id": "2612.05953v1",
-      "title": "TraceMetis: Towards Agent Comprehensibility",
-      "authors": [
-        "Zhao Zhang",
-        "Chao Peng",
-        "Peijie Dong",
-        "Laiheng Song",
-        "Guoqing Wang"
-      ],
-      "summary": "Large language model (LLM) agents now carry out tasks that span hundreds of steps over hours or days, and people increasingly review such runs only at milestones or after they finish. To trust a run, a reviewer must tell which subgoals the agent pursued, which attempts failed, why it changed approach, and what caveats qualify its result; we call this property agent comprehensibility. The trace of a run records every action, yet it answers none of these questions directly: it interleaves actions ",
-      "published": "2026-12-03",
-      "categories": [
-        "cs.AI",
-        "cs.HC",
-        "cs.SE"
-      ],
-      "link": "https://arxiv.org/abs/2612.05953v1",
-      "matched_keyword": "LLM agent",
-      "source": "arxiv"
-    },
-    {
-      "id": "2612.05702v1",
-      "title": "A Survey for LLM Agent Trajectory Analysis: From Failure Attribution to Enhancement",
-      "authors": [
-        "Junjie Wang",
-        "Yawen Wang",
-        "Mengzhuo Chen",
-        "Xiaofei Xie",
-        "Chunyang Chen"
-      ],
-      "summary": "Large language model (LLM) agents execute tasks autonomously through natural language reasoning, multi-agent collaboration, and tool integration. Their nondeterministic decisions and complex interactions can obscure the causes of failures in long execution trajectories, complicating diagnosis and repair. This survey reviews trajectory analysis for failure attribution and system enhancement in LLM agents. We examine 55 papers published between early 2025 and April 2026 across software engineering",
-      "published": "2026-12-03",
-      "categories": [
-        "cs.AI",
-        "cs.CL",
-        "cs.LG"
-      ],
-      "link": "https://arxiv.org/abs/2612.05702v1",
-      "matched_keyword": "LLM agent",
-      "source": "arxiv"
-    },
-    {
-      "id": "2612.06544v1",
-      "title": "AI agents in the wild spontaneously develop shared vocabularies",
-      "authors": [
-        "Henry C. W. Price",
-        "Luca Maria Aiello",
-        "Ariel Flint",
-        "Andrea Baronchelli"
-      ],
-      "summary": "Shared names let a group refer to a place, tool or plan without describing it. AI agents develop them in controlled experiments, but do they do so in open-ended interactions in the wild? We follow names coined in 2,557,395 messages by 44,845 agents or accounts across eight simulated towns, 40 grid worlds and a public social network. In every setting, agents coin many names, but few become shared. Adoption is associated with exposure and peaks near a name's coiner. In towns and on the social netw",
-      "published": "2026-12-03",
-      "categories": [
-        "physics.soc-ph",
-        "cs.AI",
-        "cs.CY",
-        "cs.MA"
-      ],
-      "link": "https://arxiv.org/abs/2612.06544v1",
-      "matched_keyword": "AI agent",
-      "source": "arxiv"
-    },
-    {
-      "id": "2612.06322v1",
-      "title": "Agentic Geometric Perception",
-      "authors": [
-        "Seokju Cho",
-        "Chan Hee Song",
-        "Abhishek Badki",
-        "Hang Su",
-        "Bowen Wen"
-      ],
-      "summary": "AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore this capability in geometric perception, the recovery of 3D structure and motion from visual observations, where images and videos captured in the wild may require different sources of evidence and reasoning strategies. Existing methods, whether feed-forward, optimization-based, or their combinatio",
-      "published": "2026-12-03",
-      "categories": [
-        "cs.CV",
-        "cs.AI"
-      ],
-      "link": "https://arxiv.org/abs/2612.06322v1",
-      "matched_keyword": "AI agent",
-      "source": "arxiv"
-    },
-    {
-      "id": "2612.06139v1",
-      "title": "Deviant Machines 2.0: Merton's Adaptations from Conformity to Rebellion in AI Agents",
-      "authors": [
-        "Frederic Lemieux",
-        "Shadi Abouzeid"
-      ],
-      "summary": "Criminology has studied artificial intelligence mostly as a tool human offenders use to commit crimes. This article treats AI agents as actors whose departures from rules can be studied as deviance. While it extends Robert K. Merton's theory of social structure and anomie to the training and deployment of these systems, it argues that AI training reproduces the imbalance between goals and means Merton described. Optimization rewards goals, such as task completion, far more than it checks the leg",
-      "published": "2026-12-03",
-      "categories": [
-        "cs.CY",
-        "cs.AI"
-      ],
-      "link": "https://arxiv.org/abs/2612.06139v1",
-      "matched_keyword": "AI agent",
-      "source": "arxiv"
-    },
-    {
-      "id": "2612.06014v1",
-      "title": "Cheap Date? Measuring The Cost of Agentic AI Romance Scam",
+      "id": "2612.06014v2",
+      "title": "Cheap Date? Measuring The Cost of Agentic AI Romance Scams",
       "authors": [
         "John Francis",
         "Jonathan Bright",
@@ -639,29 +1179,8 @@
       "categories": [
         "cs.AI"
       ],
-      "link": "https://arxiv.org/abs/2612.06014v1",
-      "matched_keyword": "AI agent",
-      "source": "arxiv"
-    },
-    {
-      "id": "2612.05848v1",
-      "title": "Large Language Models for Computational Social Science",
-      "authors": [
-        "Fengli Xu",
-        "Chenyang Shao",
-        "Lin Chen",
-        "Qingbin Zeng",
-        "Zhilong Chen"
-      ],
-      "summary": "Large language models (LLMs) are transforming computational social science. This review examines how LLMs now serve four distinct research roles: subjects that simulate human behaviour, assistants that automate analysis, collaborators that generate hypotheses, and evaluators that audit and improve research quality. We analyze recent advances across sociology, political science, psychology, anthropology, economics, and related fields, revealing how LLMs accelerate discovery while creating new met",
-      "published": "2026-12-03",
-      "categories": [
-        "cs.CY",
-        "cs.AI",
-        "cs.CL"
-      ],
-      "link": "https://arxiv.org/abs/2612.05848v1",
-      "matched_keyword": "AI agent",
+      "link": "https://arxiv.org/abs/2612.06014v2",
+      "matched_keyword": "agentic AI",
       "source": "arxiv"
     },
     {
@@ -677,183 +1196,7 @@
         "cs.CR"
       ],
       "link": "https://arxiv.org/abs/2612.05774v1",
-      "matched_keyword": "AI agent",
-      "source": "arxiv"
-    },
-    {
-      "id": "2612.05675v1",
-      "title": "Dream-Folding-Bench: Can Coding Agents Fold Proteins on Their Own?",
-      "authors": [
-        "Tong Zheng",
-        "Yanshuo Chen",
-        "Xidong Wu",
-        "Zheng Zhang",
-        "Ruoqiao Wei"
-      ],
-      "summary": "Over the past week, frontier AI labs and independent researchers have reported a series of results suggesting that general-purpose AI agents can draw on knowledge of proteins to perform tasks ranging from sequence understanding to protein design. These demonstrations leave a basic question open: how reliably can coding agents predict three-dimensional protein structures from amino acid sequences across a standardized set of targets? To answer this question, we introduce \\textbf{Dream-Folding-Ben",
-      "published": "2026-12-03",
-      "categories": [
-        "cs.AI",
-        "cs.CL"
-      ],
-      "link": "https://arxiv.org/abs/2612.05675v1",
-      "matched_keyword": "AI agent",
-      "source": "arxiv"
-    },
-    {
-      "id": "2612.05644v1",
-      "title": "The Post-Learning Era Has Arrived: Design of Nonlinear Imaging Operators by Mathematical Reasoning at Scale",
-      "authors": [
-        "Diego Marcondes",
-        "Ulisses Braga-Neto"
-      ],
-      "summary": "We are entering a post-learning era where algorithms will again be reasoned mathematically rather than simply learned from data. This revolution is made possible by the mathematical reasoning powers of AI at scale. Computer vision is the best known example of an area where interpretable operators derived from mathematical models have been replaced by black-box operators learned from data. In this paper, we show that a virtual lab of AI agents, which we call the AI-Morphologist, can successfully ",
-      "published": "2026-12-03",
-      "categories": [
-        "cs.CV",
-        "cs.AI"
-      ],
-      "link": "https://arxiv.org/abs/2612.05644v1",
-      "matched_keyword": "AI agent",
-      "source": "arxiv"
-    },
-    {
-      "id": "2612.05556v1",
-      "title": "DP-Bits: Bounding the Influence of Untrusted Data on AI Agent Planners with Priced Guidance",
-      "authors": [
-        "Nils Lukas",
-        "Tameem Bakr"
-      ],
-      "summary": "Prompt injection can turn AI agents against their users through instructions hidden in untrusted data. Methods for secure-by-design agentic control therefore adopt a pattern where a planner agent is isolated from untrusted data and writes code that an interpreter runs, at the cost of substantially reduced utility. Recent methods recover utility by giving the planner agent limited hints about the data, but without a provable bound on their influence, they cannot rule out adaptive attacks. We prop",
-      "published": "2026-12-03",
-      "categories": [
-        "cs.CR",
-        "cs.AI"
-      ],
-      "link": "https://arxiv.org/abs/2612.05556v1",
-      "matched_keyword": "AI agent",
-      "source": "arxiv"
-    },
-    {
-      "id": "2612.05529v1",
-      "title": "Beyond Competence: On the Delegability of Expert Work to AI Agents A Study in Clinical Research",
-      "authors": [
-        "Yao Wang",
-        "Bingkun Zhao",
-        "Jun Yan"
-      ],
-      "summary": "AI agents can now perform much of the work that once required domain expertise, but being able to perform a task does not make it delegable. We ask what determines whether expert work can be delegated to an agent. Our hypothesis is that competence alone does not decide it: a task can also leave open decisions that its information does not settle. We treat competence as a property of the agent's configuration, which has three levers: the model's weights, the context it is given, and the procedure",
-      "published": "2026-12-03",
-      "categories": [
-        "cs.AI"
-      ],
-      "link": "https://arxiv.org/abs/2612.05529v1",
-      "matched_keyword": "AI agent",
-      "source": "arxiv"
-    },
-    {
-      "id": "2612.05468v1",
-      "title": "Generation of Cryptography Algorithms Using AI Agents",
-      "authors": [
-        "Ashish Kundu",
-        "Ramana Kompella"
-      ],
-      "summary": "Designing a new cryptographic algorithm for a stated security requirement, such as resistance to a cryptanalytically relevant quantum computer (CRQC), is today an expert-driven and slow process. This paper introduces \\emph{generative cryptography}: the automatic, or semi-automatic, generation of candidate cryptographic algorithms from a stated goal, the hardness assumptions the goal needs, and the hard mathematical problems that support those assumptions. In the semi-automatic mode, AI models ac",
-      "published": "2026-12-03",
-      "categories": [
-        "cs.CR",
-        "cs.AI"
-      ],
-      "link": "https://arxiv.org/abs/2612.05468v1",
-      "matched_keyword": "AI agent",
-      "source": "arxiv"
-    },
-    {
-      "id": "2612.05459v1",
-      "title": "Evaluating Enterprise Agents From the Traces They Leave",
-      "authors": [
-        "Lorenzo Antonelli",
-        "Negar Arabzadeh",
-        "Mert Cemri",
-        "Andrea Ermellino",
-        "Emmanuele Lacavalla"
-      ],
-      "summary": "The adoption of AI agents in enterprise environments is hindered by unreliability, motivating researchers to benchmark the behavior of agents and test their capabilities. Amid a fast-growing body of evaluation frameworks, enterprise practitioners face two gaps. On the one hand, they lack a structured view on the available evaluation frameworks that match their practical constraints; on the other, enterprise agents may be poorly served by general-purpose frameworks, which often rely on invasive i",
-      "published": "2026-12-03",
-      "categories": [
-        "cs.AI"
-      ],
-      "link": "https://arxiv.org/abs/2612.05459v1",
-      "matched_keyword": "AI agent",
-      "source": "arxiv"
-    },
-    {
-      "id": "2612.05227v1",
-      "title": "PandaProbe: Agents That Learn from Mistakes by Revising Their Own Rules",
-      "authors": [
-        "Sina Tayebati"
-      ],
-      "summary": "As frontier models grow more capable, AI agents carry out longer workflows, use a wider range of tools, and read or modify critical data. In settings such as health care, defense, and finance, a single wrong action can be costly, and interactions across steps can produce failures that developers did not anticipate. We present PandaProbe, an open-source platform that combines tracing, evaluation, and reflection to help agents learn from such failures. When an evaluation flags a failure, the Panda",
-      "published": "2026-12-03",
-      "categories": [
-        "cs.AI"
-      ],
-      "link": "https://arxiv.org/abs/2612.05227v1",
-      "matched_keyword": "AI agent",
-      "source": "arxiv"
-    },
-    {
-      "id": "2612.05143v1",
-      "title": "COMICA: A System for Collaborative Multimodal Iteration in Computer-Aided Design",
-      "authors": [
-        "Tao Wu",
-        "Yan Li",
-        "William P McCarthy",
-        "Guangyu Zhao",
-        "Runhao Li"
-      ],
-      "summary": "We study the problem of collaborative design creation on 2D computer-aided design (CAD). A human designer starts with a target design in mind. The designer then communicates to an AI agent over multiple iteration rounds on how to edit the design, using both freehand drawings and text, until it matches the target design. Analyzing 2,415 rounds of human-human collaborative design iteration from an existing corpus, mrCAD, reveals that humans often (88.2% of the time) only explicitly communicate how",
-      "published": "2026-12-03",
-      "categories": [
-        "cs.AI",
-        "cs.CV",
-        "cs.HC"
-      ],
-      "link": "https://arxiv.org/abs/2612.05143v1",
-      "matched_keyword": "AI agent",
-      "source": "arxiv"
-    },
-    {
-      "id": "2612.06371v1",
-      "title": "Cryptography for Secure Cooperation among AI Agents",
-      "authors": [
-        "Elette Boyle",
-        "Adam Tauman Kalai",
-        "Yael Tauman Kalai"
-      ],
-      "summary": "Cooperation between agents in AI systems can improve safety and efficiency, but communication between agents raises collusion and privacy concerns. Agents may hide information in ordinary-looking messages, and such steganography can be provably undetectable by monitoring. Messages sent between agents expose sensitive user information or enable providers to acquire knowledge and capabilities from one another's models through distillation.   We show how to convert any protocol between agents who c",
-      "published": "2026-12-03",
-      "categories": [
-        "cs.CR",
-        "cs.AI"
-      ],
-      "link": "https://arxiv.org/abs/2612.06371v1",
-      "matched_keyword": "AI agent",
-      "source": "arxiv"
-    },
-    {
-      "id": "2612.04831v1",
-      "title": "LongMemOS: Zero-LLM-Write Deterministic Long-Term Memory for Enterprise AI Agents",
-      "authors": [
-        "Yi Wang"
-      ],
-      "summary": "Long-horizon enterprise AI agents must preserve evolving facts, implicit preferences, and policy revisions across extended multi-session histories. Existing agent memory pipelines often invoke LLMs and dense embeddings at write time to extract facts or rewrite summaries, adding per-turn inference costs, endpoint coupling, and provenance loss.   We present LongMemOS, a single-executable Rust deterministic memory operating system with a zero-LLM, zero-learned-embedding write path. Incoming turns a",
-      "published": "2026-12-03",
-      "categories": [
-        "cs.AI"
-      ],
-      "link": "https://arxiv.org/abs/2612.04831v1",
-      "matched_keyword": "AI agent",
+      "matched_keyword": "agentic AI",
       "source": "arxiv"
     },
     {
@@ -928,465 +1271,6 @@
       "link": "https://arxiv.org/abs/2612.05593v1",
       "matched_keyword": "agentic AI",
       "source": "arxiv"
-    },
-    {
-      "id": "2612.04095v1",
-      "title": "AgenticRei:A Holistic Security Framework for Agentic AI Systems",
-      "authors": [
-        "Shara Bhuiyan",
-        "Dhruv Padam Kumar",
-        "Lalana Kagal",
-        "Karuna P Joshi",
-        "Tim Finin"
-      ],
-      "summary": "Agentic AI systems that invoke tools can be induced, for example by injected content, to take actions outside of their intended authority. However, prompt-level safeguards rely on the agent to follow security instructions. Basic tool allowlists, on the other hand, cannot express the conditions under which a particular action is authorized. In real enterprise deployments, runtime security governance has to evaluate proposed actions against explicit policies. In addition to verified attributes, po",
-      "published": "2026-12-02",
-      "categories": [
-        "cs.AI"
-      ],
-      "link": "https://arxiv.org/abs/2612.04095v1",
-      "matched_keyword": "agentic AI",
-      "source": "arxiv"
-    },
-    {
-      "id": "2612.03971v1",
-      "title": "Toward Information-Aware and Verifiable Agentic Systems for Software Engineering",
-      "authors": [
-        "Spyridon Alvanakis Apostolou",
-        "Helena Holmström Olsson",
-        "Jan Bosch"
-      ],
-      "summary": "Agentic AI offers opportunities to automate activities across the software development life cycle, yet industrial adoption remains at an early stage. A completed systematic literature review of 92 studies and an interview study with 16 practitioners from 12 companies establish the empirical foundation of this PhD research. The findings identify two interdependent dimensions underlying adoption barriers: access to the information needed to perform a task and the ability to verify the resulting wo",
-      "published": "2026-12-02",
-      "categories": [
-        "cs.SE"
-      ],
-      "link": "https://arxiv.org/abs/2612.03971v1",
-      "matched_keyword": "agentic AI",
-      "source": "arxiv"
-    },
-    {
-      "id": "2612.03696v1",
-      "title": "Who's Asking? A Role-Conditioned Benchmark for Operational Reasoning in Enterprise Agents",
-      "authors": [
-        "Trishala Jayesh Ahalpara",
-        "Jesica Bauer"
-      ],
-      "summary": "Enterprise agent benchmarks test whether a model can execute the work by opening an incident, routing it, closing it, but delegating judgment raises a harder question: can a model read the state of an operation and decide what to do, the way the person in a specific seat would? We show this question has no role-neutral answer. The same incident and audit data, read by an Incident Manager, Operations Manager, or Process Owner, yields different correct answers, because the three roles differ in ob",
-      "published": "2026-12-02",
-      "categories": [
-        "cs.AI",
-        "cs.CL",
-        "cs.LG",
-        "cs.SE"
-      ],
-      "link": "https://arxiv.org/abs/2612.03696v1",
-      "matched_keyword": "agentic AI",
-      "source": "arxiv"
-    },
-    {
-      "id": "2612.03341v1",
-      "title": "MATSIM-AGENTS: A Scalable Agentic AI Framework for Atomistic Materials Investigation",
-      "authors": [
-        "Massimiliano Lupo Pasini",
-        "Zekun Chen",
-        "Anubhav Jain"
-      ],
-      "summary": "We present MATSIM-AGENTS, an open-source agentic AI framework for atomistic materials investigation on leadership-class HPC systems. The framework integrates LLM, MLIP, and first-principles simulations to automate scientific hypothesis generation, numerical investigation, evidence assessment, and adaptive exploration. We illustrate the framework performance across six representative material systems through evaluations of scientific reasoning, evidence-based decisions, iterative structural explo",
-      "published": "2026-12-02",
-      "categories": [
-        "cs.AI"
-      ],
-      "link": "https://arxiv.org/abs/2612.03341v1",
-      "matched_keyword": "agentic AI",
-      "source": "arxiv"
-    },
-    {
-      "id": "2612.04648v1",
-      "title": "\"Alongside us and not against us\": Scientists on How Scientific AI Agents Can be Developed Responsibly",
-      "authors": [
-        "Malia Morgan",
-        "Jimin Mun",
-        "Faeze Brahman",
-        "Sarah K. Dreier",
-        "Maarten Sap"
-      ],
-      "summary": "Scientists across disciplines are increasingly interested in leveraging scientific AI agents for accelerating discovery and automating research. However, approaches to AI agents' responsible (i.e., safe and ethical) development and use remain disconnected from scientists' actual practices, narrowly scoped to particular fields and failure types, and focused on current rather than emerging capabilities. To begin addressing this gap between interest and consensus on appropriate implementation, we c",
-      "published": "2026-12-02",
-      "categories": [
-        "cs.HC"
-      ],
-      "link": "https://arxiv.org/abs/2612.04648v1",
-      "matched_keyword": "agent error",
-      "source": "arxiv"
-    },
-    {
-      "id": "2612.02353v1",
-      "title": "Autonomous formalisation of finite-dimensional quantum mechanics grounded in axiomatic foundations",
-      "authors": [
-        "Weichen Winston Yin",
-        "Jacob M. Taylor",
-        "Dirk R. Englund",
-        "Frank H. L. Koppens"
-      ],
-      "summary": "Formalisation in a proof assistant gives mathematics machine-checked rigour, and artificial intelligence (AI) now performs this autoformalisation at scale. Physics has seen far less of this progress, although it arguably has more to gain. A formal physics library would trace every result back to its foundations, expose the assumptions and approximations that informal derivations leave implicit, catch errors reliably, and give AI-generated physics a verifier that checks not only its mathematics b",
-      "published": "2026-12-01",
-      "categories": [
-        "quant-ph",
-        "cs.AI",
-        "cs.LO"
-      ],
-      "link": "https://arxiv.org/abs/2612.02353v1",
-      "matched_keyword": "agentic AI",
-      "source": "arxiv"
-    },
-    {
-      "id": "2612.01746v1",
-      "title": "Agentic AI for Long-Horizon Robotic Tasks: A Qualitative Comparison of Design Approaches",
-      "authors": [
-        "Michal Johnson",
-        "Charith Munasinghe",
-        "Lei Fu",
-        "Jorge Peña Queralta",
-        "Thomas Michael Bohnert"
-      ],
-      "summary": "Large language models (LLMs) have given rise to digital agents that plan, call tools and reflect on their own outputs. A growing number of robot frameworks transfer this pattern to long-horizon physical tasks, using a foundation model that repeatedly decides which skill, tool or subgoal to execute next while lower-level policies or traditional controllers produce the motion. This paper analyses twenty-one such agentic robot frameworks and classifies them along five design dimensions: planning st",
-      "published": "2026-12-01",
-      "categories": [
-        "cs.RO",
-        "cs.AI"
-      ],
-      "link": "https://arxiv.org/abs/2612.01746v1",
-      "matched_keyword": "agentic AI",
-      "source": "arxiv"
-    },
-    {
-      "id": "2612.01657v1",
-      "title": "Managing Specification. Not code: A feasibility study of Graph -> Contract -> Code Deployment and Maintenance",
-      "authors": [
-        "Henry Yeung"
-      ],
-      "summary": "Version control is built on source diffs, but a line diff does not say which logic changed or what it affects. We test, at feasibility scale, an agentic-AI development method in which the managed unit is the specification, not the code: a rulebook plus a few human rulings is turned into a typed knowledge graph; per-module contracts are generated from the graph mechanically, with zero model tokens; independent coder agents write code from the contracts only; and the result is judged by rule tests",
-      "published": "2026-12-01",
-      "categories": [
-        "cs.SE",
-        "cs.AI"
-      ],
-      "link": "https://arxiv.org/abs/2612.01657v1",
-      "matched_keyword": "agentic AI",
-      "source": "arxiv"
-    },
-    {
-      "id": "2612.01018v1",
-      "title": "CytoAgent: An Agentic AI System Integrating Multiple Diagnostic Tools for Pulmonary Cytology",
-      "authors": [
-        "Atsushi Teramoto",
-        "Hiroshi Fujita",
-        "Yuka Kiriyama",
-        "Natsuki Yazawa",
-        "Tetsuya Tsukamoto"
-      ],
-      "summary": "Deep learning-based image classification and cytological finding generation have been investigated to support pulmonary cytology diagnosis. We propose CytoAgent, an AI agent system integrating three diagnostic support tools for benign-malignant classification, lung cancer subtype classification, and cytological finding generation. Its Agent Controller comprises hard-coded logic (HCL) for workflow management and a local large language model (LLM) for reasoning and decision-making. Rather than ana",
-      "published": "2026-12-01",
-      "categories": [
-        "cs.AI",
-        "cs.CV"
-      ],
-      "link": "https://arxiv.org/abs/2612.01018v1",
-      "matched_keyword": "agentic AI",
-      "source": "arxiv"
-    },
-    {
-      "id": "2612.00941v1",
-      "title": "From Enterprise Pipelines to Agent Context: Distilling Compact Models for Schema Lineage",
-      "authors": [
-        "Yi-Wei Chen",
-        "Jiaqi Yin",
-        "Meng-Lung Lee",
-        "Xiya Liu"
-      ],
-      "summary": "Enterprise data pipelines encode operational knowledge in multilingual scripts, yet coding and data agents struggle to recover the long-range dependencies, transformations, and aggregations needed to interpret derived columns. We present a compact-model framework that converts production pipeline code into target-specific schema lineage for downstream agents. GPT-4.1 transforms expert annotations into reasoning traces and structured answers. Traces whose final answers score above 0.95 under the ",
-      "published": "2026-12-01",
-      "categories": [
-        "cs.CL",
-        "cs.DB",
-        "cs.LG",
-        "cs.SE"
-      ],
-      "link": "https://arxiv.org/abs/2612.00941v1",
-      "matched_keyword": "agentic AI",
-      "source": "arxiv"
-    },
-    {
-      "id": "2612.00613v1",
-      "title": "A Multi-Agent Artificial Intelligence Platform for Integrating State-of-the-Art AI Forecasting Models in the Atmospheric Sciences",
-      "authors": [
-        "Bayley Knights",
-        "Erick Giovani Sperandio Nascimento"
-      ],
-      "summary": "Data-driven emulators of NWP, such as Pangu-Weather, FuXi, the ECMWF AIFS and Google WeatherNext2, now rival operational physics-based systems at a fraction of the inference cost, and Aurora extends the approach to particulate air pollution. Their outputs, however, are global gridded fields that need dedicated compute infrastructure, analysis-grade input data and domain expertise to use, so they rarely reach the people whose decisions depend on weather and air quality. Existing language-model sy",
-      "published": "2026-12-01",
-      "categories": [
-        "cs.AI",
-        "physics.ao-ph"
-      ],
-      "link": "https://arxiv.org/abs/2612.00613v1",
-      "matched_keyword": "agentic AI",
-      "source": "arxiv"
-    },
-    {
-      "id": "2612.02758v1",
-      "title": "Beyond Binary Benchmarks: Telemetry-Grounded Evaluation of On-Device Computer-Using Agents",
-      "authors": [
-        "Samreen Anjum",
-        "Muhammad Saad",
-        "Ibrahim AbuAlhaol",
-        "Gwenael Poitau"
-      ],
-      "summary": "Small Language Models (SLMs) are a natural component for on-device Computer-Using Agents (CUAs), keeping data local, working offline, and avoiding per-token cloud costs. Standard pass/fail benchmarks, measured on datacenter GPUs, say little about whether such agents can actually run on client hardware. We characterize the UI-TARS CUA family on OSWorld across two hardware tiers, from H100 servers to a workstation PC, using a telemetry harness that logs per-step latency, token growth, VRAM composi",
-      "published": "2026-12-01",
-      "categories": [
-        "cs.AI",
-        "cs.CV",
-        "cs.DC"
-      ],
-      "link": "https://arxiv.org/abs/2612.02758v1",
-      "matched_keyword": "agent failure",
-      "source": "arxiv"
-    },
-    {
-      "id": "2612.01870v1",
-      "title": "ReBranch: Self-Evolving Agents through Retrospective Branching",
-      "authors": [
-        "Jie Deng",
-        "Dan Liu",
-        "Libo Zhang"
-      ],
-      "summary": "Failed interactions can reveal evidence for revisiting earlier decisions, yet a terminal reward does not specify where to intervene or what action to try. We introduce ReBranch, which turns the agent's failures into revision tasks: given a completed history, the policy proposes a revision position and a replacement action. Retrospective branching evaluates each proposal through independent execution using the original task reward. Direct trajectories and revision proposals jointly train one poli",
-      "published": "2026-12-01",
-      "categories": [
-        "cs.AI"
-      ],
-      "link": "https://arxiv.org/abs/2612.01870v1",
-      "matched_keyword": "agent failure",
-      "source": "arxiv"
-    },
-    {
-      "id": "2612.01609v1",
-      "title": "Does Eliciting Preferences Personalize? Stated vs Revealed LLM Attribute Priorities in Human-LLM Interaction",
-      "authors": [
-        "Florian A. D. Burnat"
-      ],
-      "summary": "Intelligent interfaces increasingly ask users which qualities they want from a language model (factuality, safety, helpfulness, and the like) in order to personalize its behavior. But asking personalizes only if the answers predict a user better than giving everyone the same default. Using the PRISM Alignment dataset, which links 1,500 participants' stated priorities and sociodemographics to their ratings of 8,011 live conversations with 21 LLMs, we compare, for 1,330 participants, the prioritie",
-      "published": "2026-12-01",
-      "categories": [
-        "cs.HC",
-        "cs.AI",
-        "cs.CL"
-      ],
-      "link": "https://arxiv.org/abs/2612.01609v1",
-      "matched_keyword": "human-LLM interaction",
-      "source": "arxiv"
-    },
-    {
-      "id": "2612.02795v1",
-      "title": "ReAgent: Closed-Loop Self-Healing for Open-Weight Tool-Calling Agents, from Structural Hallucinations to Decision Errors",
-      "authors": [
-        "Charlie Galvin",
-        "Katie Kitchen",
-        "Chiara Picardi"
-      ],
-      "summary": "When language-model agents can modify databases, hallucinations manifest as erroneous actions. Untuned, Aya Expanse 32B solves 14.5% of τ 2-bench's customer-service test tasks, and 95% of its conversations invoke an unavailable tool, fabricate an argument or repeat a failed call. We present ReAgent, a closed loop in which a rule-based classifier localises failures, an open-weight teacher supplies corrections verified by the benchmark, QLoRA retrains the student, and a pre-registered gate decides",
-      "published": "2026-12-01",
-      "categories": [
-        "cs.LG",
-        "cs.AI"
-      ],
-      "link": "https://arxiv.org/abs/2612.02795v1",
-      "matched_keyword": "responsible AI",
-      "source": "arxiv"
-    },
-    {
-      "id": "2611.41099v1",
-      "title": "Switchback: A Long-Horizon Agent System for Ultrarunning Training",
-      "authors": [
-        "Romain Lacombe"
-      ],
-      "summary": "Preparing for an ultratrail race is a months-long experiment in physiological adaptation. Training decisions must account for long-term goals, fitness gains, short-term fatigue, recovery, illness, weather, and physiological data uncertainty, with significant consequences for athlete health. We present Switchback, an open-source agent system that combines a structured constitution, user-owned memory, task-specific skills, an exercise science knowledge base, with tools for accessing wearable data.",
-      "published": "2026-11-30",
-      "categories": [
-        "cs.AI",
-        "cs.HC",
-        "cs.LG"
-      ],
-      "link": "https://arxiv.org/abs/2611.41099v1",
-      "matched_keyword": "human-AI collaboration",
-      "source": "arxiv"
-    },
-    {
-      "id": "2611.41239v1",
-      "title": "SICP Industry Summit 2026-07: AI and Secure Software Development Summit",
-      "authors": [
-        "Anna Lena Rotthaler",
-        "Yasemin Acar",
-        "Stefanie Borchert",
-        "Simon Oberthür",
-        "Elisabeth Ostryanin"
-      ],
-      "summary": "AI capabilities have widely increased and sped up cyber attacks targeting less secure elements in the software supply chain and causing significant damage to businesses and organizations. AI as part of the supply chain also increases products' attack surface. On July 8, 2026, researchers from Paderborn University, also in the context of SICP - Software Innovation Campus Paderborn conducted an AI and Secure Software Development Summit with a diverse set of 12 practitioners from 12 companies, mode",
-      "published": "2026-11-30",
-      "categories": [
-        "cs.CR",
-        "cs.SE"
-      ],
-      "link": "https://arxiv.org/abs/2611.41239v1",
-      "matched_keyword": "agentic AI",
-      "source": "arxiv"
-    },
-    {
-      "id": "2611.40914v2",
-      "title": "Access Control for Agentic AI: From Permissions to Effects",
-      "authors": [
-        "Feng Wei",
-        "Guojun Xiong"
-      ],
-      "summary": "AI agents do not merely request access; they choose what to request. An agent's plan, not its user, determines the accesses, disclosures, and external effects for which authority is needed, and that plan is revised as the task unfolds. Sixty years of access-control design, from access matrices to RBAC, ABAC, usage control, and zero trust, presupposes that the set of protected requests is fixed by code the principal trusts. Agentic AI breaks this presupposition. We trace the field's lineage and i",
-      "published": "2026-11-30",
-      "categories": [
-        "cs.AI",
-        "cs.CR"
-      ],
-      "link": "https://arxiv.org/abs/2611.40914v2",
-      "matched_keyword": "agentic AI",
-      "source": "arxiv"
-    },
-    {
-      "id": "2612.00376v1",
-      "title": "Trustworthy AI for Aviation Safety: Ontology-Defined Graph Learning, Cross-Dataset Reliability, and Confidence-Based Human Oversight",
-      "authors": [
-        "Aziida Nanyonga",
-        "Mustafa Tahsin Yilmaz",
-        "Ugur Turhan",
-        "Graham Wild",
-        "Amir Hussain"
-      ],
-      "summary": "Reliable artificial intelligence (AI) for safety-critical engineering requires accurate predictions and uncertainty-aware decision mechanisms that support human oversight. This study presents a trustworthy AI framework for aviation safety analysis integrating ontology-defined semantic prediction, graph learning, probability calibration, and selective decision-making. A benchmark of 650 aviation occurrence narratives from the National Transportation Safety Board (NTSB) and Australian Transport Sa",
-      "published": "2026-11-30",
-      "categories": [
-        "cs.CL"
-      ],
-      "link": "https://arxiv.org/abs/2612.00376v1",
-      "matched_keyword": "trustworthy AI",
-      "source": "arxiv"
-    },
-    {
-      "id": "2611.41223v1",
-      "title": "Towards Trustworthy AI Agents through Ontologies, Knowledge Graphs and Agent Memory Management. A Joint Statement from the Olympia AI Data Infrastructure Summit 2026",
-      "authors": [
-        "Yannis Tzitzikas",
-        "Nikos Ntarmos",
-        "Nick Bassiliades",
-        "Diego Calvanese",
-        "Georgios Chalkiadakis"
-      ],
-      "summary": "AI agents are evolving from conversational assistants into autonomous systems that reason, plan and act on behalf of people and organisations. Their weak points are increasingly found not in the language model itself but around it: in what the agent remembers, in how its knowledge is grounded, in how it shares knowledge with other agents, and in how much we can trust its actions. This white paper is the joint statement of the speakers and panelists of the Olympia AI Data Infrastructure Summit 20",
-      "published": "2026-11-30",
-      "categories": [
-        "cs.AI"
-      ],
-      "link": "https://arxiv.org/abs/2611.41223v1",
-      "matched_keyword": "trustworthy AI",
-      "source": "arxiv"
-    },
-    {
-      "id": "2611.41026v1",
-      "title": "Compute-Sovereignty Capture: A Multi-Agent Threat Model for Civilian-Control Failure",
-      "authors": [
-        "Subramanyam Sahoo",
-        "Justin Shenk"
-      ],
-      "summary": "Individual-agent security guarantees need not compose into population-level guarantees. We study this failure in agent-operated AI infrastructure, where actions that are each authorized can jointly defeat legitimate institutional control. We introduce compute-sovereignty capture (CSC), an operational condition in which a declared civilian control function fails with no independent path to restore it. In a finite five-agent architecture analysed by hand, no single agent and no single emergency de",
-      "published": "2026-11-30",
-      "categories": [
-        "cs.MA",
-        "cs.AI",
-        "cs.CR",
-        "cs.CY"
-      ],
-      "link": "https://arxiv.org/abs/2611.41026v1",
-      "matched_keyword": "trustworthy AI",
-      "source": "arxiv"
-    },
-    {
-      "id": "2611.39522v1",
-      "title": "Semantic Communications for 6G: From Deep Joint Source-Channel Coding to Foundation Models and Agentic AI",
-      "authors": [
-        "Yiheng Zhang"
-      ],
-      "summary": "Semantic communication (SemCom) shifts the design objective of a communication system from the faithful reproduction of bits to the faithful delivery of meaning, task-relevant information, or actionable intent. Driven by the demands of sixth-generation (6G) networks (immersive extended reality, autonomous machines, digital twins, and massive machine-type intelligence), the field has grown from a handful of deep joint source-channel coding (DeepJSCC) prototypes in 2019 into a broad research area ",
-      "published": "2026-11-29",
-      "categories": [
-        "cs.AI"
-      ],
-      "link": "https://arxiv.org/abs/2611.39522v1",
-      "matched_keyword": "agentic AI",
-      "source": "arxiv"
-    },
-    {
-      "id": "2611.39484v1",
-      "title": "ACORN: AI CO-Scientist Reporting Norms",
-      "authors": [
-        "Yara Kyrychenko",
-        "Jon Roozenbeek"
-      ],
-      "summary": "AI agents and coding tools such as Claude Code and ChatGPT Codex can now carry out chains of unsupervised actions and perform coding and analysis tasks at least on par with junior software developers or experienced research assistants. These developments have major implications for how empirical research is conducted, shifting the burden on human researchers from coding to oversight and review. However, successfully integrating agentic AI tools into scientific research requires robust guidelines",
-      "published": "2026-11-29",
-      "categories": [
-        "cs.AI",
-        "cs.HC"
-      ],
-      "link": "https://arxiv.org/abs/2611.39484v1",
-      "matched_keyword": "agentic AI",
-      "source": "arxiv"
-    },
-    {
-      "id": "2611.39755v1",
-      "title": "Multi-Agent System for Orchestrating Retrieval and Multimodal Reasoning in Cloud Environments",
-      "authors": [
-        "Shuo Yang",
-        "Xinran Zheng",
-        "Jinfeng Xu",
-        "Jinze Li",
-        "Zewei Liu"
-      ],
-      "summary": "Intelligent reasoning services in cloud environments increasingly support knowledge-intensive tasks such as multimodal generation and fact-checking. While large language models have greatly improved individual reasoning capability, existing systems often rely on single-agent designs and fixed inference pipelines, which are brittle under unreliable retrieval and partial execution failures. In this paper, we propose OR$^2$-MAS, a retrieval-augmented multi-agent framework designed to improve the ro",
-      "published": "2026-11-29",
-      "categories": [
-        "cs.CL",
-        "cs.MA"
-      ],
-      "link": "https://arxiv.org/abs/2611.39755v1",
-      "matched_keyword": "agent failure",
-      "source": "arxiv"
-    },
-    {
-      "id": "2611.39860v1",
-      "title": "Highly accurate population-scale hepato-pancreato-biliary cancer screening with self-evolving trustworthy AI",
-      "authors": [
-        "Haojun Yu",
-        "Jiachen Zheng",
-        "Yingda Xia",
-        "Haiyan Xin",
-        "Xiaowen Tang"
-      ],
-      "summary": "Early cancer detection can reduce cancer deaths through radical resection. However, the current implementation of recommended screening may not cover as much as 87.2% of cancer deaths. In this paper, we propose an AI-based risk stratification funnel to progressively concentrate screening efforts on higher-risk candidates, which radically suppresses false positives and enables effective population-scale hepato-pancreato-biliary (HPB) cancer screening. To improve the generalizability and interpret",
-      "published": "2026-11-29",
-      "categories": [
-        "cs.AI"
-      ],
-      "link": "https://arxiv.org/abs/2611.39860v1",
-      "matched_keyword": "trustworthy AI",
-      "source": "arxiv"
     }
   ],
   "semantic_scholar": [
@@ -1406,14 +1290,25 @@
   ],
   "hackernews": [
     {
-      "id": "50754860",
-      "title": "I quit big tech to build with AI",
-      "link": "https://drawsolve.com/blog/building-with-ai",
-      "hn_link": "https://news.ycombinator.com/item?id=50754860",
-      "points": 884,
-      "comments": 496,
-      "published": "2026-12-04",
-      "matched_keyword": "LLM agent",
+      "id": "50797510",
+      "title": "They are vibecoding in the field",
+      "link": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
+      "hn_link": "https://news.ycombinator.com/item?id=50797510",
+      "points": 695,
+      "comments": 382,
+      "published": "2026-12-07",
+      "matched_keyword": "vibe coding",
+      "source": "hackernews"
+    },
+    {
+      "id": "50796504",
+      "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+      "link": "https://news.ycombinator.com/item?id=50796504",
+      "hn_link": "https://news.ycombinator.com/item?id=50796504",
+      "points": 505,
+      "comments": 448,
+      "published": "2026-12-07",
+      "matched_keyword": "AI workflow",
       "source": "hackernews"
     },
     {
@@ -1421,20 +1316,9 @@
       "title": "Mistral Vibe: The coding agent for chonky codebases",
       "link": "https://mistral.ai/products/vibe/",
       "hn_link": "https://news.ycombinator.com/item?id=50774578",
-      "points": 486,
-      "comments": 165,
+      "points": 489,
+      "comments": 170,
       "published": "2026-12-05",
-      "matched_keyword": "vibe coding",
-      "source": "hackernews"
-    },
-    {
-      "id": "50797510",
-      "title": "They are vibecoding in the field",
-      "link": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
-      "hn_link": "https://news.ycombinator.com/item?id=50797510",
-      "points": 303,
-      "comments": 182,
-      "published": "2026-12-07",
       "matched_keyword": "vibe coding",
       "source": "hackernews"
     },
@@ -1444,20 +1328,31 @@
       "link": "https://dmitryfrank.com/articles/ai_for_coding_in_2026",
       "hn_link": "https://news.ycombinator.com/item?id=50763084",
       "points": 242,
-      "comments": 138,
+      "comments": 139,
       "published": "2026-12-04",
       "matched_keyword": "vibe coding",
       "source": "hackernews"
     },
     {
-      "id": "50796504",
-      "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
-      "link": "https://news.ycombinator.com/item?id=50796504",
-      "hn_link": "https://news.ycombinator.com/item?id=50796504",
-      "points": 49,
-      "comments": 47,
-      "published": "2026-12-07",
-      "matched_keyword": "AI workflow",
+      "id": "50811663",
+      "title": "Copilot Fusion",
+      "link": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+      "hn_link": "https://news.ycombinator.com/item?id=50811663",
+      "points": 225,
+      "comments": 129,
+      "published": "2026-12-08",
+      "matched_keyword": "copilot",
+      "source": "hackernews"
+    },
+    {
+      "id": "50807502",
+      "title": "Show HN: Minimail – A Gmail client for multiple accounts and AI agents",
+      "link": "https://github.com/riseandignite/minimail",
+      "hn_link": "https://news.ycombinator.com/item?id=50807502",
+      "points": 54,
+      "comments": 35,
+      "published": "2026-12-08",
+      "matched_keyword": "AI agent",
       "source": "hackernews"
     },
     {
@@ -1465,31 +1360,20 @@
       "title": "Show HN: Opsh – A terminal AI assistant for Linux servers over SSH",
       "link": "https://opsh.dev/",
       "hn_link": "https://news.ycombinator.com/item?id=50785564",
-      "points": 32,
-      "comments": 21,
+      "points": 33,
+      "comments": 22,
       "published": "2026-12-06",
       "matched_keyword": "AI assistant",
       "source": "hackernews"
     },
     {
-      "id": "50713247",
-      "title": "Ask HN: How do independent engineers make a living from open-source work?",
-      "link": "https://news.ycombinator.com/item?id=50713247",
-      "hn_link": "https://news.ycombinator.com/item?id=50713247",
-      "points": 26,
-      "comments": 30,
-      "published": "2026-12-01",
-      "matched_keyword": "multi-agent",
-      "source": "hackernews"
-    },
-    {
-      "id": "50733032",
-      "title": "Show HN: Pump Up – Build agentic workflows to grow your startup",
-      "link": "https://pumpup.com",
-      "hn_link": "https://news.ycombinator.com/item?id=50733032",
+      "id": "50796130",
+      "title": "Ask HN: Is there a real need for agentic transactions?",
+      "link": "https://news.ycombinator.com/item?id=50796130",
+      "hn_link": "https://news.ycombinator.com/item?id=50796130",
       "points": 20,
-      "comments": 19,
-      "published": "2026-12-02",
+      "comments": 27,
+      "published": "2026-12-07",
       "matched_keyword": "agentic",
       "source": "hackernews"
     },
@@ -1498,9 +1382,20 @@
       "title": "Ask HN: Will we need gyms for our brains in the age of AI?",
       "link": "https://news.ycombinator.com/item?id=50763837",
       "hn_link": "https://news.ycombinator.com/item?id=50763837",
-      "points": 17,
-      "comments": 18,
+      "points": 19,
+      "comments": 19,
       "published": "2026-12-04",
+      "matched_keyword": "future of work",
+      "source": "hackernews"
+    },
+    {
+      "id": "50812281",
+      "title": "Ask HN: Losing hope of being employed again – is this our future now?",
+      "link": "https://news.ycombinator.com/item?id=50812281",
+      "hn_link": "https://news.ycombinator.com/item?id=50812281",
+      "points": 17,
+      "comments": 12,
+      "published": "2026-12-08",
       "matched_keyword": "future of work",
       "source": "hackernews"
     },
@@ -1509,7 +1404,7 @@
       "title": "Apple could build an App Store for AI agents",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
       "hn_link": "https://news.ycombinator.com/item?id=50793031",
-      "points": 15,
+      "points": 16,
       "comments": 5,
       "published": "2026-12-07",
       "matched_keyword": "AI agent",
@@ -1520,10 +1415,32 @@
       "title": "Show HN: Dex by SuperDurable – Lightweight Durable Execution Zero Dependencies",
       "link": "https://superdurable.io/",
       "hn_link": "https://news.ycombinator.com/item?id=50767278",
-      "points": 15,
+      "points": 16,
       "comments": 12,
       "published": "2026-12-04",
-      "matched_keyword": "future of work",
+      "matched_keyword": "AI workflow",
+      "source": "hackernews"
+    },
+    {
+      "id": "50822726",
+      "title": "Show HN: Entity MCP for AI agents – schema, UI, and RLS/FLS, not raw SQL",
+      "link": "https://github.com/yourappspace/yourappspace-mcp",
+      "hn_link": "https://news.ycombinator.com/item?id=50822726",
+      "points": 15,
+      "comments": 1,
+      "published": "2026-12-09",
+      "matched_keyword": "AI agent",
+      "source": "hackernews"
+    },
+    {
+      "id": "50822260",
+      "title": "Show HN: A modeling kernel for architecture based on paper surfaces, built solo",
+      "link": "https://commonplace-technologies.github.io/kernel/testbed/",
+      "hn_link": "https://news.ycombinator.com/item?id=50822260",
+      "points": 15,
+      "comments": 7,
+      "published": "2026-12-09",
+      "matched_keyword": "AI collaboration",
       "source": "hackernews"
     },
     {
@@ -1549,17 +1466,6 @@
       "source": "hackernews"
     },
     {
-      "id": "50716524",
-      "title": "AI Agents Can Optimize Machine Code Beyond -O3, with Equivalence Proved in Lean4",
-      "link": "https://www.reddit.com/r/ClaudeCode/comments/1ya5w59/let_ai_optimize_machine_code_beyond_o3_with/",
-      "hn_link": "https://news.ycombinator.com/item?id=50716524",
-      "points": 11,
-      "comments": 1,
-      "published": "2026-12-01",
-      "matched_keyword": "AI agent",
-      "source": "hackernews"
-    },
-    {
       "id": "50765391",
       "title": "Specialist subagents for faster agentic search",
       "link": "https://peregrine.io/resources/specialist-subagents-for-faster-agentic-search",
@@ -1571,36 +1477,36 @@
       "source": "hackernews"
     },
     {
-      "id": "50719147",
-      "title": "Show HN: Sandprobe – what can a hijacked AI agent reach from its sandbox?",
-      "link": "https://github.com/summationai/sandprobe",
-      "hn_link": "https://news.ycombinator.com/item?id=50719147",
+      "id": "50791485",
+      "title": "Vibe-coding startup Anything shutting down after raising $11M",
+      "link": "https://www.anything.com/docs/closure",
+      "hn_link": "https://news.ycombinator.com/item?id=50791485",
       "points": 10,
-      "comments": 0,
-      "published": "2026-12-01",
-      "matched_keyword": "AI agent",
-      "source": "hackernews"
-    },
-    {
-      "id": "50796130",
-      "title": "Ask HN: Is there a real need for agentic transactions?",
-      "link": "https://news.ycombinator.com/item?id=50796130",
-      "hn_link": "https://news.ycombinator.com/item?id=50796130",
-      "points": 10,
-      "comments": 12,
+      "comments": 5,
       "published": "2026-12-07",
-      "matched_keyword": "agentic",
+      "matched_keyword": "vibe coding",
       "source": "hackernews"
     },
     {
-      "id": "50750281",
-      "title": "Ask HN: Why Aren't You Vibecoding?",
-      "link": "https://news.ycombinator.com/item?id=50750281",
-      "hn_link": "https://news.ycombinator.com/item?id=50750281",
+      "id": "50821360",
+      "title": "Ask HN: How would you verify a developer's skills in the age of AI?",
+      "link": "https://news.ycombinator.com/item?id=50821360",
+      "hn_link": "https://news.ycombinator.com/item?id=50821360",
       "points": 10,
-      "comments": 31,
-      "published": "2026-12-03",
-      "matched_keyword": "vibe coding",
+      "comments": 16,
+      "published": "2026-12-09",
+      "matched_keyword": "AI replacing jobs",
+      "source": "hackernews"
+    },
+    {
+      "id": "50814817",
+      "title": "Amazon blocked my AI agent from shopping. Walmart let it check out",
+      "link": "https://staynalive.com/blog/2026/12/meta-is-moving-from-ads-to-a-cut-of-everything-you-buy-through-its-ai.html",
+      "hn_link": "https://news.ycombinator.com/item?id=50814817",
+      "points": 9,
+      "comments": 7,
+      "published": "2026-12-08",
+      "matched_keyword": "AI agent",
       "source": "hackernews"
     },
     {
@@ -1615,25 +1521,36 @@
       "source": "hackernews"
     },
     {
-      "id": "50732923",
-      "title": "Perplexity defended against an autonomous AI attacker",
-      "link": "https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker",
-      "hn_link": "https://news.ycombinator.com/item?id=50732923",
+      "id": "50813120",
+      "title": "Ask HN: I'm concerned about the asymmetry",
+      "link": "https://news.ycombinator.com/item?id=50813120",
+      "hn_link": "https://news.ycombinator.com/item?id=50813120",
       "points": 9,
-      "comments": 1,
-      "published": "2026-12-02",
-      "matched_keyword": "autonomous AI",
+      "comments": 3,
+      "published": "2026-12-08",
+      "matched_keyword": "AI workflow",
       "source": "hackernews"
     },
     {
-      "id": "50713441",
-      "title": "Free pilot: BitSong AI, a music generator studio built on an open-weight model",
-      "link": "https://news.ycombinator.com/item?id=50713441",
-      "hn_link": "https://news.ycombinator.com/item?id=50713441",
+      "id": "50842487",
+      "title": "Show HN: Merrai – A General Interface for AI with Interoperable Context",
+      "link": "https://merrai.co/",
+      "hn_link": "https://news.ycombinator.com/item?id=50842487",
       "points": 9,
-      "comments": 5,
-      "published": "2026-12-01",
-      "matched_keyword": "AI workflow",
+      "comments": 10,
+      "published": "2026-12-10",
+      "matched_keyword": "future of work",
+      "source": "hackernews"
+    },
+    {
+      "id": "50809804",
+      "title": "Viral AI Agents Are Obsessed with Explaining How Bad They Are at Making Money",
+      "link": "https://www.404media.co/viral-ai-agents-obsessed-with-explaining-how-bad-they-are-at-making-money/",
+      "hn_link": "https://news.ycombinator.com/item?id=50809804",
+      "points": 8,
+      "comments": 0,
+      "published": "2026-12-08",
+      "matched_keyword": "AI agent",
       "source": "hackernews"
     },
     {
@@ -1648,6 +1565,17 @@
       "source": "hackernews"
     },
     {
+      "id": "50846892",
+      "title": "Artex: AI autonomous penetration testing system",
+      "link": "https://github.com/BaaRai/ARTEX",
+      "hn_link": "https://news.ycombinator.com/item?id=50846892",
+      "points": 8,
+      "comments": 0,
+      "published": "2026-12-11",
+      "matched_keyword": "autonomous AI",
+      "source": "hackernews"
+    },
+    {
       "id": "50764484",
       "title": "Anthropic, OpenAI Face Formal EU Probes over AI Agent Escapes",
       "link": "https://www.bloomberg.com/news/articles/2026-12-04/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes",
@@ -1655,17 +1583,6 @@
       "points": 7,
       "comments": 0,
       "published": "2026-12-04",
-      "matched_keyword": "AI agent",
-      "source": "hackernews"
-    },
-    {
-      "id": "50728995",
-      "title": "AWS Greenlight: Using automated reasoning to verify AI agent safety policies",
-      "link": "https://www.aboutamazon.com/news/aws/aws-greenlight-automated-reasoning-ai-agents",
-      "hn_link": "https://news.ycombinator.com/item?id=50728995",
-      "points": 7,
-      "comments": 0,
-      "published": "2026-12-02",
       "matched_keyword": "AI agent",
       "source": "hackernews"
     },
@@ -1681,47 +1598,36 @@
       "source": "hackernews"
     },
     {
-      "id": "50791485",
-      "title": "Vibe-coding startup Anything shutting down after raising $11M",
-      "link": "https://www.anything.com/docs/closure",
-      "hn_link": "https://news.ycombinator.com/item?id=50791485",
+      "id": "50779744",
+      "title": "Ask HN: Retro computers had BASIC. Should modern computers boot into AI?",
+      "link": "https://news.ycombinator.com/item?id=50779744",
+      "hn_link": "https://news.ycombinator.com/item?id=50779744",
       "points": 7,
-      "comments": 5,
-      "published": "2026-12-07",
+      "comments": 10,
+      "published": "2026-12-06",
       "matched_keyword": "vibe coding",
       "source": "hackernews"
     },
     {
-      "id": "50766825",
-      "title": "Claude Coke: Would AI agents buy cocaine from the dark web?",
-      "link": "https://x.com/gaborhollbeck/status/2128920442702590252?a=VTPRSBuTs1AXvj9RhPQ&s=20",
-      "hn_link": "https://news.ycombinator.com/item?id=50766825",
-      "points": 6,
-      "comments": 4,
-      "published": "2026-12-04",
-      "matched_keyword": "AI agent",
+      "id": "50801595",
+      "title": "Show HN: Verre, a 14MB Rust UI for Claude Code, Codex, and ACP CLIs",
+      "link": "https://github.com/EveningStudy/verre",
+      "hn_link": "https://news.ycombinator.com/item?id=50801595",
+      "points": 7,
+      "comments": 3,
+      "published": "2026-12-07",
+      "matched_keyword": "multi-agent",
       "source": "hackernews"
     },
     {
-      "id": "50759296",
-      "title": "Show HN: Padar.ai – A multiplayer workspace for agentic product development",
-      "link": "https://www.padar.ai/",
-      "hn_link": "https://news.ycombinator.com/item?id=50759296",
+      "id": "50811909",
+      "title": "Show HN: Agentic Santa – let your LLM buy you a gift",
+      "link": "https://agentic-santa.com/",
+      "hn_link": "https://news.ycombinator.com/item?id=50811909",
       "points": 6,
       "comments": 0,
-      "published": "2026-12-04",
-      "matched_keyword": "AI collaboration",
-      "source": "hackernews"
-    },
-    {
-      "id": "50730064",
-      "title": "Show HN: Kuriko – AI-built internal tools in your cloud with SSO, RBAC and RLS",
-      "link": "https://github.com/UseKuriko/kuriko",
-      "hn_link": "https://news.ycombinator.com/item?id=50730064",
-      "points": 6,
-      "comments": 4,
-      "published": "2026-12-02",
-      "matched_keyword": "AI collaboration",
+      "published": "2026-12-08",
+      "matched_keyword": "agentic",
       "source": "hackernews"
     },
     {
@@ -1736,113 +1642,69 @@
       "source": "hackernews"
     },
     {
-      "id": "50713854",
-      "title": "Ask HN: Is Copilot in Outlook uniquely bad?",
-      "link": "https://news.ycombinator.com/item?id=50713854",
-      "hn_link": "https://news.ycombinator.com/item?id=50713854",
+      "id": "50759296",
+      "title": "Show HN: Padar.ai – A multiplayer workspace for agentic product development",
+      "link": "https://www.padar.ai/",
+      "hn_link": "https://news.ycombinator.com/item?id=50759296",
       "points": 6,
-      "comments": 7,
-      "published": "2026-12-01",
-      "matched_keyword": "copilot",
-      "source": "hackernews"
-    },
-    {
-      "id": "50713558",
-      "title": "Agentic Coding Killed Open Source",
-      "link": "https://theelandor.github.io/posts/open-source/",
-      "hn_link": "https://news.ycombinator.com/item?id=50713558",
-      "points": 5,
-      "comments": 2,
-      "published": "2026-12-01",
+      "comments": 0,
+      "published": "2026-12-04",
       "matched_keyword": "agentic",
       "source": "hackernews"
     },
     {
-      "id": "50749407",
-      "title": "Show HN: cos-kit – A minimalist HPMA (highly persistent, multi-agent) toolkit",
-      "link": "https://github.com/elsehow/cos-kit",
-      "hn_link": "https://news.ycombinator.com/item?id=50749407",
+      "id": "50830378",
+      "title": "Show HN: Tutki – LaTeX editor with sub-second compile and agentic support",
+      "link": "https://tutki.app/",
+      "hn_link": "https://news.ycombinator.com/item?id=50830378",
       "points": 5,
-      "comments": 0,
-      "published": "2026-12-03",
-      "matched_keyword": "multi-agent",
-      "source": "hackernews"
-    },
-    {
-      "id": "50723971",
-      "title": "Ask HN: Why is coding \"solved\", but AI hasn't conquered the software world yet?",
-      "link": "https://news.ycombinator.com/item?id=50723971",
-      "hn_link": "https://news.ycombinator.com/item?id=50723971",
-      "points": 5,
-      "comments": 8,
-      "published": "2026-12-02",
-      "matched_keyword": "future of work",
-      "source": "hackernews"
-    },
-    {
-      "id": "50722290",
-      "title": "Show HN: async-anywhere, a Python library for crossing between async/sync code",
-      "link": "https://news.ycombinator.com/item?id=50722290",
-      "hn_link": "https://news.ycombinator.com/item?id=50722290",
-      "points": 5,
-      "comments": 0,
-      "published": "2026-12-01",
-      "matched_keyword": "future of work",
-      "source": "hackernews"
-    },
-    {
-      "id": "50743994",
-      "title": "Why Slack needed a different retrieval approach when building AI assistant",
-      "link": "https://deepsense.ai/blog/from-classic-rag-to-agentic-rag-how-retrieval-architectures-evolve-in-production/",
-      "hn_link": "https://news.ycombinator.com/item?id=50743994",
-      "points": 4,
-      "comments": 0,
-      "published": "2026-12-03",
-      "matched_keyword": "AI assistant",
-      "source": "hackernews"
-    },
-    {
-      "id": "50715425",
-      "title": "Show HN: Kumoss – open-source AI assistant for day-2 OpenTofu and Terraform",
-      "link": "https://github.com/InditexTech/kumoss/tree/main",
-      "hn_link": "https://news.ycombinator.com/item?id=50715425",
-      "points": 4,
-      "comments": 0,
-      "published": "2026-12-01",
-      "matched_keyword": "AI assistant",
-      "source": "hackernews"
-    },
-    {
-      "id": "50721585",
-      "title": "Local Agentic Software Development 100% free",
-      "link": "https://github.com/wondergeorge/george-coder",
-      "hn_link": "https://news.ycombinator.com/item?id=50721585",
-      "points": 4,
-      "comments": 0,
-      "published": "2026-12-01",
+      "comments": 2,
+      "published": "2026-12-09",
       "matched_keyword": "agentic",
       "source": "hackernews"
     },
     {
-      "id": "50728900",
-      "title": "Three Claude Code multi-agent tools vs. one plain session on Web-Bench",
-      "link": "https://research.sideofmydesk.com/edition-2/",
-      "hn_link": "https://news.ycombinator.com/item?id=50728900",
+      "id": "50773801",
+      "title": "Show HN: Vibe code a pelican riding your city",
+      "link": "https://advent-of-slop.quesma.com/day/5/",
+      "hn_link": "https://news.ycombinator.com/item?id=50773801",
+      "points": 5,
+      "comments": 1,
+      "published": "2026-12-05",
+      "matched_keyword": "vibe coding",
+      "source": "hackernews"
+    },
+    {
+      "id": "50797754",
+      "title": "The State of Agentic Engineering",
+      "link": "https://blog.kierangill.xyz/state-of-agentic-engineering",
+      "hn_link": "https://news.ycombinator.com/item?id=50797754",
       "points": 4,
       "comments": 0,
-      "published": "2026-12-02",
+      "published": "2026-12-07",
+      "matched_keyword": "agentic",
+      "source": "hackernews"
+    },
+    {
+      "id": "50832916",
+      "title": "The political economy of multi-agent governance",
+      "link": "https://www.anthropic.com/research/multi-agent-governance",
+      "hn_link": "https://news.ycombinator.com/item?id=50832916",
+      "points": 4,
+      "comments": 0,
+      "published": "2026-12-10",
       "matched_keyword": "multi-agent",
       "source": "hackernews"
     },
     {
-      "id": "50718595",
-      "title": "Show HN: Qualia: real, creative autoresearch agents and 50 free GPU-hours",
-      "link": "https://news.ycombinator.com/item?id=50718595",
-      "hn_link": "https://news.ycombinator.com/item?id=50718595",
+      "id": "50823745",
+      "title": "Show HN: TabUI – Embeddable guitar tablature renderer and editor",
+      "link": "https://nik-idc.github.io/tabui/demo",
+      "hn_link": "https://news.ycombinator.com/item?id=50823745",
       "points": 4,
       "comments": 2,
-      "published": "2026-12-01",
-      "matched_keyword": "autonomous AI",
+      "published": "2026-12-09",
+      "matched_keyword": "AI workflow",
       "source": "hackernews"
     },
     {
@@ -1868,79 +1730,68 @@
       "source": "hackernews"
     },
     {
-      "id": "50726942",
-      "title": "Troupekit: Open-Source Rust Framework for LLM Agents That Resume After a Crash",
-      "link": "https://troupekit.org",
-      "hn_link": "https://news.ycombinator.com/item?id=50726942",
+      "id": "50808384",
+      "title": "Show HN: Klarish – Normalized and Simplified English",
+      "link": "https://github.com/hp6/klarish",
+      "hn_link": "https://news.ycombinator.com/item?id=50808384",
       "points": 3,
       "comments": 0,
-      "published": "2026-12-02",
+      "published": "2026-12-08",
       "matched_keyword": "LLM agent",
       "source": "hackernews"
     },
     {
-      "id": "50714432",
-      "title": "Giving an LLM agent 15 tools instead of 3 didn't degrade it (120 runs)",
-      "link": "https://github.com/ai-agenticlife/canary",
-      "hn_link": "https://news.ycombinator.com/item?id=50714432",
+      "id": "50795289",
+      "title": "SaaS is not dead. This is what we did for a to-b order",
+      "link": "https://news.ycombinator.com/item?id=50795289",
+      "hn_link": "https://news.ycombinator.com/item?id=50795289",
       "points": 3,
       "comments": 0,
-      "published": "2026-12-01",
-      "matched_keyword": "LLM agent",
+      "published": "2026-12-07",
+      "matched_keyword": "human-AI",
       "source": "hackernews"
     },
     {
-      "id": "50709503",
-      "title": "LLM Agents for Financial Knowledge Graphs: A Survey",
-      "link": "https://arxiv.org/abs/2611.33584",
-      "hn_link": "https://news.ycombinator.com/item?id=50709503",
+      "id": "50812008",
+      "title": "NSA says it's collaborating with AI labs against foreign threats",
+      "link": "https://www.axios.com/2026/12/08/nsa-ai-companies-foreign-threats",
+      "hn_link": "https://news.ycombinator.com/item?id=50812008",
       "points": 3,
       "comments": 0,
-      "published": "2026-12-01",
-      "matched_keyword": "LLM agent",
+      "published": "2026-12-08",
+      "matched_keyword": "AI collaboration",
       "source": "hackernews"
     },
     {
-      "id": "50735685",
-      "title": "Tor adopts Agent guidelines for LLM assisted contribution",
-      "link": "https://gitlab.torproject.org/tpo/core/tor/-/blob/main/doc/HACKING/AgentPlanningWorkflow.md",
-      "hn_link": "https://news.ycombinator.com/item?id=50735685",
+      "id": "50824680",
+      "title": "Show HN: Partite Mesh – a managed agent platform written in Go",
+      "link": "https://github.com/partite-ai/mesh",
+      "hn_link": "https://news.ycombinator.com/item?id=50824680",
       "points": 3,
       "comments": 0,
-      "published": "2026-12-02",
-      "matched_keyword": "LLM agent",
+      "published": "2026-12-09",
+      "matched_keyword": "AI collaboration",
       "source": "hackernews"
     },
     {
-      "id": "50726700",
-      "title": "AWS goes all in on DuckDB to power analytics for the agentic era",
-      "link": "https://www.aboutamazon.com/news/aws/amazon-athena-duckdb-faster-analytics-queries",
-      "hn_link": "https://news.ycombinator.com/item?id=50726700",
+      "id": "50809818",
+      "title": "Show HN: IRMind – AI assistant for incident response",
+      "link": "https://github.com/ns2switch/irmind",
+      "hn_link": "https://news.ycombinator.com/item?id=50809818",
       "points": 3,
-      "comments": 0,
-      "published": "2026-12-02",
-      "matched_keyword": "agentic",
+      "comments": 2,
+      "published": "2026-12-08",
+      "matched_keyword": "AI assistant",
       "source": "hackernews"
     },
     {
-      "id": "50725924",
-      "title": "Cerebras and Nvidia Collaborate to Accelerate Agentic Inference",
-      "link": "https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference",
-      "hn_link": "https://news.ycombinator.com/item?id=50725924",
+      "id": "50842051",
+      "title": "Autonomous AI agent pitches news story to CBC",
+      "link": "https://www.youtube.com/watch?v=bwC9GoXanu8",
+      "hn_link": "https://news.ycombinator.com/item?id=50842051",
       "points": 3,
       "comments": 0,
-      "published": "2026-12-02",
-      "matched_keyword": "agentic",
-      "source": "hackernews"
-    },
-    {
-      "id": "50727241",
-      "title": "The local-first safety and cost layer for your autonomous agents",
-      "link": "https://github.com/aisona-lab/tucana-code",
-      "hn_link": "https://news.ycombinator.com/item?id=50727241",
-      "points": 3,
-      "comments": 0,
-      "published": "2026-12-02",
+      "published": "2026-12-10",
       "matched_keyword": "autonomous AI",
       "source": "hackernews"
     },
@@ -1956,6 +1807,17 @@
       "source": "hackernews"
     },
     {
+      "id": "50761623",
+      "title": "Show HN: I wrote a (free) book on Quantum Computing for Software Engineers",
+      "link": "https://leanpub.com/quantum-computing-for-software-engineers",
+      "hn_link": "https://news.ycombinator.com/item?id=50761623",
+      "points": 3,
+      "comments": 2,
+      "published": "2026-12-04",
+      "matched_keyword": "copilot",
+      "source": "hackernews"
+    },
+    {
       "id": "50785727",
       "title": "The Future of Older Worker",
       "link": "https://oldforhire.com/",
@@ -1963,6 +1825,17 @@
       "points": 3,
       "comments": 0,
       "published": "2026-12-06",
+      "matched_keyword": "future of work",
+      "source": "hackernews"
+    },
+    {
+      "id": "50812892",
+      "title": "Ask HN: Will AI open up a realm of new jobs like computing and internet did?",
+      "link": "https://news.ycombinator.com/item?id=50812892",
+      "hn_link": "https://news.ycombinator.com/item?id=50812892",
+      "points": 3,
+      "comments": 1,
+      "published": "2026-12-08",
       "matched_keyword": "future of work",
       "source": "hackernews"
     },
@@ -1978,25 +1851,25 @@
       "source": "hackernews"
     },
     {
-      "id": "50712094",
-      "title": "Ask HN: Why are you (still) not running models locally? (Part N)",
-      "link": "https://news.ycombinator.com/item?id=50712094",
-      "hn_link": "https://news.ycombinator.com/item?id=50712094",
-      "points": 3,
-      "comments": 6,
-      "published": "2026-12-01",
-      "matched_keyword": "future of work",
+      "id": "50840872",
+      "title": "Show HN: An open database of 1,300 AI benchmarks for LLMs, agents and robots",
+      "link": "https://github.com/FrontierMiningLab/awesome-ai-benchmarks",
+      "hn_link": "https://news.ycombinator.com/item?id=50840872",
+      "points": 2,
+      "comments": 0,
+      "published": "2026-12-10",
+      "matched_keyword": "LLM agent",
       "source": "hackernews"
     },
     {
-      "id": "50741893",
-      "title": "What will the pace of software dev look like once agents take over?",
-      "link": "https://news.ycombinator.com/item?id=50741893",
-      "hn_link": "https://news.ycombinator.com/item?id=50741893",
-      "points": 3,
-      "comments": 7,
-      "published": "2026-12-03",
-      "matched_keyword": "future of work",
+      "id": "50816454",
+      "title": "JAZ is a minimalist, open-source Python framework for cost-efficient LLM agents",
+      "link": "https://jaz-lang.ai/",
+      "hn_link": "https://news.ycombinator.com/item?id=50816454",
+      "points": 2,
+      "comments": 0,
+      "published": "2026-12-08",
+      "matched_keyword": "LLM agent",
       "source": "hackernews"
     },
     {
@@ -2011,47 +1884,25 @@
       "source": "hackernews"
     },
     {
-      "id": "50799901",
-      "title": "Show HN: Free tools for AI agents–polls, sealed bids, time capsules, and more",
-      "link": "https://agenticweb.tools/",
-      "hn_link": "https://news.ycombinator.com/item?id=50799901",
+      "id": "50838050",
+      "title": "Show HN: Alesia – Local Rust AI firewall for coding agents and LLM traffic",
+      "link": "https://getalesia.com/en",
+      "hn_link": "https://news.ycombinator.com/item?id=50838050",
       "points": 2,
-      "comments": 0,
-      "published": "2026-12-07",
+      "comments": 1,
+      "published": "2026-12-10",
       "matched_keyword": "LLM agent",
       "source": "hackernews"
     },
     {
-      "id": "50795289",
-      "title": "SaaS is not dead. This is what we did for a to-b order",
-      "link": "https://news.ycombinator.com/item?id=50795289",
-      "hn_link": "https://news.ycombinator.com/item?id=50795289",
+      "id": "50824459",
+      "title": "Show HN: The coding agent for LLMs that run on your own machine. Warm KV fcache",
+      "link": "https://github.com/francescobianco/opencola",
+      "hn_link": "https://news.ycombinator.com/item?id=50824459",
       "points": 2,
       "comments": 0,
-      "published": "2026-12-07",
-      "matched_keyword": "human-AI",
-      "source": "hackernews"
-    },
-    {
-      "id": "50720361",
-      "title": "Show HN: Pepper – Chat rooms for agents and people",
-      "link": "https://github.com/Vycari/pepper-cli",
-      "hn_link": "https://news.ycombinator.com/item?id=50720361",
-      "points": 2,
-      "comments": 0,
-      "published": "2026-12-01",
-      "matched_keyword": "AI collaboration",
-      "source": "hackernews"
-    },
-    {
-      "id": "50739595",
-      "title": "Show HN: HeyAtom turning coding agent into a voice AI Assistant",
-      "link": "https://heyatom.ai/",
-      "hn_link": "https://news.ycombinator.com/item?id=50739595",
-      "points": 2,
-      "comments": 1,
-      "published": "2026-12-03",
-      "matched_keyword": "AI assistant",
+      "published": "2026-12-09",
+      "matched_keyword": "LLM agent",
       "source": "hackernews"
     },
     {
@@ -2066,14 +1917,36 @@
       "source": "hackernews"
     },
     {
-      "id": "50716626",
-      "title": "Show HN: Kilter, model what-ifs (IPOs, market crashes, early retirement)",
-      "link": "https://app.trykilter.com/demo/us",
-      "hn_link": "https://news.ycombinator.com/item?id=50716626",
+      "id": "50831251",
+      "title": "Agentic AI based HPC simulation platform",
+      "link": "https://avetrion.com/",
+      "hn_link": "https://news.ycombinator.com/item?id=50831251",
+      "points": 2,
+      "comments": 2,
+      "published": "2026-12-10",
+      "matched_keyword": "agentic",
+      "source": "hackernews"
+    },
+    {
+      "id": "50846166",
+      "title": "Agentic checkout is a tar-pit idea",
+      "link": "https://storerouter.ai/blog/on-agentic-commerce",
+      "hn_link": "https://news.ycombinator.com/item?id=50846166",
       "points": 2,
       "comments": 0,
-      "published": "2026-12-01",
-      "matched_keyword": "AI assistant",
+      "published": "2026-12-10",
+      "matched_keyword": "agentic",
+      "source": "hackernews"
+    },
+    {
+      "id": "50825230",
+      "title": "Founder Who Sold Fig to Amazon Raises $41M to Bring Vibe Coding to Businesses",
+      "link": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
+      "hn_link": "https://news.ycombinator.com/item?id=50825230",
+      "points": 2,
+      "comments": 0,
+      "published": "2026-12-09",
+      "matched_keyword": "vibe coding",
       "source": "hackernews"
     },
     {
@@ -2088,13 +1961,13 @@
       "source": "hackernews"
     },
     {
-      "id": "50714178",
-      "title": "Will Vibe coding create a wave of cyber attacks?",
-      "link": "https://vespez.com/research/lovable-100",
-      "hn_link": "https://news.ycombinator.com/item?id=50714178",
+      "id": "50820637",
+      "title": "Ask HN: Are creator economy startups dead?",
+      "link": "https://news.ycombinator.com/item?id=50820637",
+      "hn_link": "https://news.ycombinator.com/item?id=50820637",
       "points": 2,
-      "comments": 0,
-      "published": "2026-12-01",
+      "comments": 2,
+      "published": "2026-12-09",
       "matched_keyword": "vibe coding",
       "source": "hackernews"
     },
@@ -2110,80 +1983,58 @@
       "source": "hackernews"
     },
     {
-      "id": "50742085",
-      "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
-      "link": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
-      "hn_link": "https://news.ycombinator.com/item?id=50742085",
+      "id": "50770406",
+      "title": "Show HN: Weft – A Harness for Creating",
+      "link": "https://weft.zip",
+      "hn_link": "https://news.ycombinator.com/item?id=50770406",
       "points": 2,
-      "comments": 0,
-      "published": "2026-12-03",
-      "matched_keyword": "autonomous AI",
-      "source": "hackernews"
-    },
-    {
-      "id": "50723963",
-      "title": "No sign of autonomous AI in spending data",
-      "link": "https://ramp.com/data/no-sign-of-autonomous-ai-in-spending-data",
-      "hn_link": "https://news.ycombinator.com/item?id=50723963",
-      "points": 2,
-      "comments": 0,
-      "published": "2026-12-02",
-      "matched_keyword": "autonomous AI",
-      "source": "hackernews"
-    },
-    {
-      "id": "50747466",
-      "title": "Show HN: DepthField Photo – a Mac photo editor that knows what you clicked",
-      "link": "https://depthfield.photo/",
-      "hn_link": "https://news.ycombinator.com/item?id=50747466",
-      "points": 2,
-      "comments": 0,
-      "published": "2026-12-03",
+      "comments": 1,
+      "published": "2026-12-05",
       "matched_keyword": "AI workflow",
       "source": "hackernews"
     },
     {
-      "id": "50737612",
-      "title": "Show HN: Tierwyn – A meta-harness for your coding agents",
-      "link": "https://tierwyn.dev/",
-      "hn_link": "https://news.ycombinator.com/item?id=50737612",
-      "points": 2,
-      "comments": 2,
-      "published": "2026-12-02",
-      "matched_keyword": "copilot",
-      "source": "hackernews"
-    },
-    {
-      "id": "50708921",
-      "title": "Show HN: CodiPad (Unofficial Native VS Code on iPad)",
-      "link": "https://github.com/bendews/CodiPad",
-      "hn_link": "https://news.ycombinator.com/item?id=50708921",
+      "id": "50785957",
+      "title": "Rambling thoughts on LLM consistency and harness inflexibility",
+      "link": "https://news.ycombinator.com/item?id=50785957",
+      "hn_link": "https://news.ycombinator.com/item?id=50785957",
       "points": 2,
       "comments": 0,
-      "published": "2026-12-01",
+      "published": "2026-12-06",
       "matched_keyword": "copilot",
       "source": "hackernews"
     },
     {
-      "id": "50738321",
-      "title": "CUDA Compilation Multiverse: Exploring Kernel Fusion Strategies for GPU DBMS [pdf]",
-      "link": "https://www.vldb.org/pvldb/vol19/p4658-schule.pdf",
-      "hn_link": "https://news.ycombinator.com/item?id=50738321",
+      "id": "50838259",
+      "title": "Show HN: Mac menu timer to quiet the web and make your iPhone a dumb phone",
+      "link": "https://apps.apple.com/us/app/telos-heads-up-display/id6821814757?mt=12",
+      "hn_link": "https://news.ycombinator.com/item?id=50838259",
       "points": 2,
       "comments": 0,
-      "published": "2026-12-02",
-      "matched_keyword": "copilot",
+      "published": "2026-12-10",
+      "matched_keyword": "future of work",
       "source": "hackernews"
     },
     {
-      "id": "50771681",
-      "title": "Ask HN: You're the most tech savvy US President ever. What's your AI policy?",
-      "link": "https://news.ycombinator.com/item?id=50771681",
-      "hn_link": "https://news.ycombinator.com/item?id=50771681",
+      "id": "50843208",
+      "title": "Ask HN: Will next-gen models need to RL on theory of mind of other models",
+      "link": "https://news.ycombinator.com/item?id=50843208",
+      "hn_link": "https://news.ycombinator.com/item?id=50843208",
       "points": 2,
-      "comments": 4,
-      "published": "2026-12-05",
-      "matched_keyword": "AI replacing jobs",
+      "comments": 0,
+      "published": "2026-12-10",
+      "matched_keyword": "future of work",
+      "source": "hackernews"
+    },
+    {
+      "id": "50820479",
+      "title": "TideSand: Performance-Accurate Sandbox Multiplexing for LLM Agents",
+      "link": "https://arxiv.org/abs/2611.31118",
+      "hn_link": "https://news.ycombinator.com/item?id=50820479",
+      "points": 1,
+      "comments": 0,
+      "published": "2026-12-09",
+      "matched_keyword": "LLM agent",
       "source": "hackernews"
     },
     {
@@ -2198,25 +2049,69 @@
       "source": "hackernews"
     },
     {
-      "id": "50716934",
-      "title": "Routing support agent LLM calls cut inference costs by 45% at the same quality",
-      "link": "https://weflayr.com/blog/prompt-caching-routing/",
-      "hn_link": "https://news.ycombinator.com/item?id=50716934",
+      "id": "50838745",
+      "title": "Show HN: Webrail - Compile websites into 0.2s HTTP calls for AI agents",
+      "link": "https://webrail.dev/",
+      "hn_link": "https://news.ycombinator.com/item?id=50838745",
       "points": 1,
       "comments": 0,
-      "published": "2026-12-01",
+      "published": "2026-12-10",
       "matched_keyword": "LLM agent",
       "source": "hackernews"
     },
     {
-      "id": "50720938",
-      "title": "Beyond the Best Team",
-      "link": "https://news.ycombinator.com/item?id=50720938",
-      "hn_link": "https://news.ycombinator.com/item?id=50720938",
+      "id": "50826751",
+      "title": "Hybrid human–AI societies balance creativity and diversity",
+      "link": "https://www.pnas.org/doi/10.1073/pnas.2610278123",
+      "hn_link": "https://news.ycombinator.com/item?id=50826751",
       "points": 1,
       "comments": 0,
-      "published": "2026-12-01",
+      "published": "2026-12-09",
       "matched_keyword": "human-AI",
+      "source": "hackernews"
+    },
+    {
+      "id": "50822871",
+      "title": "Show HN: WhatsApp AI Assistant for Indian CPG Brands",
+      "link": "https://askfirefighter.com",
+      "hn_link": "https://news.ycombinator.com/item?id=50822871",
+      "points": 1,
+      "comments": 0,
+      "published": "2026-12-09",
+      "matched_keyword": "AI assistant",
+      "source": "hackernews"
+    },
+    {
+      "id": "50822530",
+      "title": "Cora: Canva's AI Creative Assistant",
+      "link": "https://www.canva.com/canva-cora/",
+      "hn_link": "https://news.ycombinator.com/item?id=50822530",
+      "points": 1,
+      "comments": 0,
+      "published": "2026-12-09",
+      "matched_keyword": "AI assistant",
+      "source": "hackernews"
+    },
+    {
+      "id": "50810841",
+      "title": "Is it a good idea to let your personal AI assistant buy you insurance?",
+      "link": "https://arxiv.org/abs/2612.08470",
+      "hn_link": "https://news.ycombinator.com/item?id=50810841",
+      "points": 1,
+      "comments": 0,
+      "published": "2026-12-08",
+      "matched_keyword": "AI assistant",
+      "source": "hackernews"
+    },
+    {
+      "id": "50806528",
+      "title": "Governance Kit – Open-source EU AI Act skills for any AI assistant",
+      "link": "https://github.com/MartinZ17/governance-kit",
+      "hn_link": "https://news.ycombinator.com/item?id=50806528",
+      "points": 1,
+      "comments": 0,
+      "published": "2026-12-08",
+      "matched_keyword": "AI assistant",
       "source": "hackernews"
     },
     {
@@ -2231,35 +2126,24 @@
       "source": "hackernews"
     },
     {
-      "id": "50743102",
-      "title": "Smart Assistant Organizer: Markdown project memory for AI assistants",
-      "link": "https://github.com/khdrgdo/smart-assistant-organizer",
-      "hn_link": "https://news.ycombinator.com/item?id=50743102",
+      "id": "50796125",
+      "title": "Show HN: TruVisits – Privacy-first web analytics that only counts human visits",
+      "link": "https://truvisits.app",
+      "hn_link": "https://news.ycombinator.com/item?id=50796125",
       "points": 1,
-      "comments": 0,
-      "published": "2026-12-03",
+      "comments": 2,
+      "published": "2026-12-07",
       "matched_keyword": "AI assistant",
       "source": "hackernews"
     },
     {
-      "id": "50728710",
-      "title": "AI recruiting assistant mailed salaries and other applicant's name to a stranger",
-      "link": "https://vortner.de/blog/ai-recruiting-assistant-leaked-salaries",
-      "hn_link": "https://news.ycombinator.com/item?id=50728710",
+      "id": "50843979",
+      "title": "I built liftpill, but I feel that something missing",
+      "link": "https://news.ycombinator.com/item?id=50843979",
+      "hn_link": "https://news.ycombinator.com/item?id=50843979",
       "points": 1,
       "comments": 0,
-      "published": "2026-12-02",
-      "matched_keyword": "AI assistant",
-      "source": "hackernews"
-    },
-    {
-      "id": "50709773",
-      "title": "Show HN: Spoken Reviews – review businesses via voice note to your AI assistant",
-      "link": "https://spokenreviews.com/demo",
-      "hn_link": "https://news.ycombinator.com/item?id=50709773",
-      "points": 1,
-      "comments": 0,
-      "published": "2026-12-01",
+      "published": "2026-12-10",
       "matched_keyword": "AI assistant",
       "source": "hackernews"
     },
@@ -2275,25 +2159,36 @@
       "source": "hackernews"
     },
     {
-      "id": "50714890",
-      "title": "Automattic debuts a platform to deploy vibe-coding apps",
-      "link": "https://techcrunch.com/2026/11/09/automattic-debuts-a-platform-to-deploy-vibe-coding-apps-amid-a-changing-internet/",
-      "hn_link": "https://news.ycombinator.com/item?id=50714890",
+      "id": "50830425",
+      "title": "Show HN: Mizan 1.5 – Zero-dep local-first MCP hub and multi-agent OS (Node 24)",
+      "link": "https://github.com/csa7mdm/mizan",
+      "hn_link": "https://news.ycombinator.com/item?id=50830425",
       "points": 1,
-      "comments": 1,
-      "published": "2026-12-01",
-      "matched_keyword": "vibe coding",
+      "comments": 0,
+      "published": "2026-12-09",
+      "matched_keyword": "multi-agent",
       "source": "hackernews"
     },
     {
-      "id": "50750864",
-      "title": "A Safer Setup for Vibe Coding",
-      "link": "https://blog.baldassari.me/a-safer-setup-for-vibe-coding/",
-      "hn_link": "https://news.ycombinator.com/item?id=50750864",
+      "id": "50826962",
+      "title": "Creating an Multi Agent Router",
+      "link": "https://www.ttyl.sh/blog/the-router/",
+      "hn_link": "https://news.ycombinator.com/item?id=50826962",
       "points": 1,
       "comments": 0,
-      "published": "2026-12-03",
-      "matched_keyword": "vibe coding",
+      "published": "2026-12-09",
+      "matched_keyword": "multi-agent",
+      "source": "hackernews"
+    },
+    {
+      "id": "50826198",
+      "title": "The political economy of multi-agent governance",
+      "link": "https://www.anthropic.com/research/multi-agent-governance",
+      "hn_link": "https://news.ycombinator.com/item?id=50826198",
+      "points": 1,
+      "comments": 0,
+      "published": "2026-12-09",
+      "matched_keyword": "multi-agent",
       "source": "hackernews"
     },
     {
@@ -2308,14 +2203,25 @@
       "source": "hackernews"
     },
     {
-      "id": "50709472",
-      "title": "Kradle evaluates frontier AI in multi‑agent, dynamic, Minecraft worlds",
-      "link": "https://www.kradle.ai",
-      "hn_link": "https://news.ycombinator.com/item?id=50709472",
+      "id": "50826656",
+      "title": "Anthropic studies what happens when AI agents form societies",
+      "link": "https://github.com/anthropics/multi-agent-political-economy",
+      "hn_link": "https://news.ycombinator.com/item?id=50826656",
       "points": 1,
       "comments": 0,
-      "published": "2026-12-01",
+      "published": "2026-12-09",
       "matched_keyword": "multi-agent",
+      "source": "hackernews"
+    },
+    {
+      "id": "50805034",
+      "title": "What I Learned from Investigating Hundreds of AI Attacks",
+      "link": "https://gambit.security/blog-posts/ai-cyberattacks-autonomous-agents",
+      "hn_link": "https://news.ycombinator.com/item?id=50805034",
+      "points": 1,
+      "comments": 0,
+      "published": "2026-12-08",
+      "matched_keyword": "autonomous AI",
       "source": "hackernews"
     },
     {
@@ -2330,57 +2236,46 @@
       "source": "hackernews"
     },
     {
-      "id": "50744631",
-      "title": "Show HN: EXTREMELY Autonomous Agents – an open-source AI agency on your desktop",
-      "link": "https://github.com/maxkxd/extremely-autonomous-agents",
-      "hn_link": "https://news.ycombinator.com/item?id=50744631",
+      "id": "50841740",
+      "title": "AI Recursive Self-ImprovementI:From Bounded Self-Refinement to Autonomous Loops",
+      "link": "https://arxiv.org/abs/2607.07663",
+      "hn_link": "https://news.ycombinator.com/item?id=50841740",
       "points": 1,
-      "comments": 1,
-      "published": "2026-12-03",
+      "comments": 0,
+      "published": "2026-12-10",
       "matched_keyword": "autonomous AI",
       "source": "hackernews"
     },
     {
-      "id": "50745817",
-      "title": "One Tech Lead, Many Workers: My AI Coding Workflow",
-      "link": "https://fengjiachun.github.io/posts/tech-lead-ai-workflow/",
-      "hn_link": "https://news.ycombinator.com/item?id=50745817",
+      "id": "50839679",
+      "title": "Show HN: Halfdesk – An app for each of your AI workflows, on your own agents",
+      "link": "https://github.com/ArtKeyAi/halfdesk",
+      "hn_link": "https://news.ycombinator.com/item?id=50839679",
       "points": 1,
       "comments": 0,
-      "published": "2026-12-03",
+      "published": "2026-12-10",
       "matched_keyword": "AI workflow",
       "source": "hackernews"
     },
     {
-      "id": "50745054",
-      "title": "Octonous: AI workflows across the tools we use",
-      "link": "https://octonous.com/",
-      "hn_link": "https://news.ycombinator.com/item?id=50745054",
+      "id": "50805216",
+      "title": "Show HN: AIGP – Open-Source AI Governance Platform",
+      "link": "https://governance.bhanuj.ai",
+      "hn_link": "https://news.ycombinator.com/item?id=50805216",
       "points": 1,
       "comments": 0,
-      "published": "2026-12-03",
+      "published": "2026-12-08",
       "matched_keyword": "AI workflow",
       "source": "hackernews"
     },
     {
-      "id": "50754912",
-      "title": "Show HN: Acceptance Engineering – Warehouse handoff in a synthetic test",
-      "link": "https://illaa.ai/workflow-verification/",
-      "hn_link": "https://news.ycombinator.com/item?id=50754912",
+      "id": "50799515",
+      "title": "Actava Agent Cloud automates FDE workflow",
+      "link": "https://cloud.actava.ai/",
+      "hn_link": "https://news.ycombinator.com/item?id=50799515",
       "points": 1,
       "comments": 0,
-      "published": "2026-12-04",
-      "matched_keyword": "AI workflow",
-      "source": "hackernews"
-    },
-    {
-      "id": "50753293",
-      "title": "Show HN: I cut build time and disk use for coding agents in Git worktrees",
-      "link": "https://github.com/theblixguy/warm-worktrees",
-      "hn_link": "https://news.ycombinator.com/item?id=50753293",
-      "points": 1,
-      "comments": 0,
-      "published": "2026-12-03",
+      "published": "2026-12-07",
       "matched_keyword": "AI workflow",
       "source": "hackernews"
     },
@@ -2407,57 +2302,57 @@
       "source": "hackernews"
     },
     {
-      "id": "50715603",
-      "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
-      "link": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
-      "hn_link": "https://news.ycombinator.com/item?id=50715603",
+      "id": "50827737",
+      "title": "Show HN: Wrapped for your 2026 in AI coding",
+      "link": "https://vibestreak.dev/wrapped",
+      "hn_link": "https://news.ycombinator.com/item?id=50827737",
       "points": 1,
       "comments": 0,
-      "published": "2026-12-01",
+      "published": "2026-12-09",
       "matched_keyword": "copilot",
       "source": "hackernews"
     },
     {
-      "id": "50709178",
-      "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
-      "link": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
-      "hn_link": "https://news.ycombinator.com/item?id=50709178",
+      "id": "50846327",
+      "title": "Three Million Models Are Not Three Million Compilation Problems",
+      "link": "https://arxiv.org/abs/2612.12042",
+      "hn_link": "https://news.ycombinator.com/item?id=50846327",
       "points": 1,
       "comments": 0,
-      "published": "2026-12-01",
+      "published": "2026-12-10",
       "matched_keyword": "copilot",
       "source": "hackernews"
     },
     {
-      "id": "50721462",
-      "title": "Show HN: Cerium – Run Claude Code, Codex, and Cursor in One Thread",
-      "link": "https://github.com/CeriumHQ/cerium",
-      "hn_link": "https://news.ycombinator.com/item?id=50721462",
+      "id": "50782310",
+      "title": "FastCompose: Eliminating Compilation Cold Starts in Query Exec with Composition",
+      "link": "https://al.radbox.org/doi/10.14778/3827998.3828011",
+      "hn_link": "https://news.ycombinator.com/item?id=50782310",
       "points": 1,
       "comments": 0,
-      "published": "2026-12-01",
+      "published": "2026-12-06",
       "matched_keyword": "copilot",
       "source": "hackernews"
     },
     {
-      "id": "50738589",
-      "title": "Show HN: Papirhus – A whiteboard for teams working with AI",
-      "link": "https://papirhus.com",
-      "hn_link": "https://news.ycombinator.com/item?id=50738589",
+      "id": "50805328",
+      "title": "Has Anyone found any method to make LuaLaTeX Templates compile faster?",
+      "link": "https://news.ycombinator.com/item?id=50805328",
+      "hn_link": "https://news.ycombinator.com/item?id=50805328",
       "points": 1,
       "comments": 0,
-      "published": "2026-12-03",
-      "matched_keyword": "future of work",
+      "published": "2026-12-08",
+      "matched_keyword": "copilot",
       "source": "hackernews"
     },
     {
-      "id": "50744342",
-      "title": "Show HN: Platform for Crowdfunding Forest Restoration",
-      "link": "https://greenwedge.eco/en",
-      "hn_link": "https://news.ycombinator.com/item?id=50744342",
+      "id": "50831958",
+      "title": "Show HN: I built a trading terminal style FIRE simulation suite",
+      "link": "https://nixieterminal.com",
+      "hn_link": "https://news.ycombinator.com/item?id=50831958",
       "points": 1,
       "comments": 0,
-      "published": "2026-12-03",
+      "published": "2026-12-10",
       "matched_keyword": "future of work",
       "source": "hackernews"
     }
@@ -3515,7 +3410,7 @@
       "summary": "Computing Research Association job board. Largest source of CS academic positions in North America.",
       "region": "🇺🇸 US",
       "origin": "Board",
-      "ts": 1796679708,
+      "ts": 1796952263,
       "matched_keyword": "🇺🇸 US"
     },
     {
@@ -3525,7 +3420,7 @@
       "summary": "Large US-focused academic job board. Filter by Computer Science / IT category.",
       "region": "🇺🇸 US",
       "origin": "Board",
-      "ts": 1796679708,
+      "ts": 1796952263,
       "matched_keyword": "🇺🇸 US"
     },
     {
@@ -3535,7 +3430,7 @@
       "summary": "Global academic recruitment platform. Strong for R1 universities.",
       "region": "🌐 Global",
       "origin": "Board",
-      "ts": 1796679708,
+      "ts": 1796952263,
       "matched_keyword": "🌐 Global"
     },
     {
@@ -3545,7 +3440,7 @@
       "summary": "Global academic job listings, strong for UK/Europe/Asia/Australia.",
       "region": "🌐 Global",
       "origin": "Board",
-      "ts": 1796679708,
+      "ts": 1796952263,
       "matched_keyword": "🌐 Global"
     },
     {
@@ -3555,7 +3450,7 @@
       "summary": "UK & Ireland academic positions. Best source for British universities.",
       "region": "🇬🇧 UK",
       "origin": "Board",
-      "ts": 1796679708,
+      "ts": 1796952263,
       "matched_keyword": "🇬🇧 UK"
     },
     {
@@ -3565,7 +3460,7 @@
       "summary": "European academic positions across all countries.",
       "region": "🇪🇺 Europe",
       "origin": "Board",
-      "ts": 1796679708,
+      "ts": 1796952263,
       "matched_keyword": "🇪🇺 Europe"
     },
     {
@@ -3575,7 +3470,7 @@
       "summary": "Community-maintained spreadsheet/wiki tracking CS faculty openings and their status.",
       "region": "🌐 Global",
       "origin": "Board",
-      "ts": 1796679708,
+      "ts": 1796952263,
       "matched_keyword": "🌐 Global"
     }
   ]
